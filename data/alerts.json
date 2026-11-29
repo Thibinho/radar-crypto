@@ -1,16 +1,21 @@
 {
-  "generated_at": "2026-11-28T15:11:06.203514+00:00",
+  "generated_at": "2026-11-29T15:14:01.556606+00:00",
   "movers": [],
   "emerging": [
     {
-      "name": "Adventure Games",
-      "change_pct": 30.5,
-      "market_cap": 89753002.08821897
+      "name": "TimeFi",
+      "change_pct": 37.4,
+      "market_cap": 1058297316.6708468
     },
     {
-      "name": "Parallelized EVM",
-      "change_pct": 25.9,
-      "market_cap": 590468690.987747
+      "name": "Adventure Games",
+      "change_pct": 28.9,
+      "market_cap": 96613339.68952224
+    },
+    {
+      "name": "Binance Megadrop",
+      "change_pct": 27.1,
+      "market_cap": 68300353.48024093
     }
   ]
 }
