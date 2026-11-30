@@ -1,21 +1,16 @@
 {
-  "generated_at": "2026-11-29T15:14:01.556606+00:00",
+  "generated_at": "2026-11-30T18:36:07.435347+00:00",
   "movers": [],
   "emerging": [
     {
-      "name": "TimeFi",
-      "change_pct": 37.4,
-      "market_cap": 1058297316.6708468
+      "name": "Binance Buildkey TGE",
+      "change_pct": 105.3,
+      "market_cap": 77934922.11050066
     },
     {
-      "name": "Adventure Games",
-      "change_pct": 28.9,
-      "market_cap": 96613339.68952224
-    },
-    {
-      "name": "Binance Megadrop",
-      "change_pct": 27.1,
-      "market_cap": 68300353.48024093
+      "name": "Fan Token",
+      "change_pct": 32.9,
+      "market_cap": 142366302.48408905
     }
   ]
 }
