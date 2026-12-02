@@ -1,16 +1,31 @@
 {
-  "generated_at": "2026-11-30T18:36:07.435347+00:00",
+  "generated_at": "2026-12-02T01:29:15.646947+00:00",
   "movers": [],
   "emerging": [
     {
       "name": "Binance Buildkey TGE",
-      "change_pct": 105.3,
-      "market_cap": 77934922.11050066
+      "change_pct": 186.5,
+      "market_cap": 93000333.60986282
     },
     {
       "name": "Fan Token",
-      "change_pct": 32.9,
-      "market_cap": 142366302.48408905
+      "change_pct": 47.0,
+      "market_cap": 156115368.8290244
+    },
+    {
+      "name": "BONK.fun Ecosystem",
+      "change_pct": 40.4,
+      "market_cap": 98691497.11349916
+    },
+    {
+      "name": "Reality Ecosystem",
+      "change_pct": 36.5,
+      "market_cap": 197635960.7651952
+    },
+    {
+      "name": "Remora Markets Tokenized rStocks",
+      "change_pct": 33.7,
+      "market_cap": 172586553.45598865
     }
   ]
 }
