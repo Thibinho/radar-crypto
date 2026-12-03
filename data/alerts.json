@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-02T01:29:15.646947+00:00",
+  "generated_at": "2026-12-03T06:28:19.989484+00:00",
   "movers": [],
   "emerging": [
     {
+      "name": "Securitize Ecosystem",
+      "change_pct": 987.9,
+      "market_cap": 1848587704.450088
+    },
+    {
       "name": "Binance Buildkey TGE",
-      "change_pct": 186.5,
-      "market_cap": 93000333.60986282
+      "change_pct": 187.9,
+      "market_cap": 98152764.0052003
     },
     {
       "name": "Fan Token",
-      "change_pct": 47.0,
-      "market_cap": 156115368.8290244
+      "change_pct": 39.6,
+      "market_cap": 149790887.7990714
     },
     {
-      "name": "BONK.fun Ecosystem",
-      "change_pct": 40.4,
-      "market_cap": 98691497.11349916
+      "name": "Nest Ecosystem",
+      "change_pct": 29.9,
+      "market_cap": 166239848.38948908
     },
     {
-      "name": "Reality Ecosystem",
-      "change_pct": 36.5,
-      "market_cap": 197635960.7651952
-    },
-    {
-      "name": "Remora Markets Tokenized rStocks",
-      "change_pct": 33.7,
-      "market_cap": 172586553.45598865
+      "name": "Tokenized Commodity Exchange-Traded Products (ETPs)",
+      "change_pct": 25.7,
+      "market_cap": 58238204.63603768
     }
   ]
 }
