@@ -1,31 +1,26 @@
 {
-  "generated_at": "2026-12-03T06:28:19.989484+00:00",
+  "generated_at": "2026-12-04T14:27:20.025699+00:00",
   "movers": [],
   "emerging": [
     {
       "name": "Securitize Ecosystem",
-      "change_pct": 987.9,
-      "market_cap": 1848587704.450088
+      "change_pct": 1000.8,
+      "market_cap": 1870422034.9174132
     },
     {
       "name": "Binance Buildkey TGE",
-      "change_pct": 187.9,
-      "market_cap": 98152764.0052003
-    },
-    {
-      "name": "Fan Token",
-      "change_pct": 39.6,
-      "market_cap": 149790887.7990714
+      "change_pct": 142.5,
+      "market_cap": 80615742.21419227
     },
     {
       "name": "Nest Ecosystem",
-      "change_pct": 29.9,
-      "market_cap": 166239848.38948908
+      "change_pct": 45.1,
+      "market_cap": 187424696.11435598
     },
     {
-      "name": "Tokenized Commodity Exchange-Traded Products (ETPs)",
-      "change_pct": 25.7,
-      "market_cap": 58238204.63603768
+      "name": "Fan Token",
+      "change_pct": 28.4,
+      "market_cap": 138065264.69815668
     }
   ]
 }
