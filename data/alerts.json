@@ -1,26 +1,104 @@
 {
-  "generated_at": "2026-12-04T14:27:20.025699+00:00",
-  "movers": [],
+  "generated_at": "2026-12-05T15:18:00.469049+00:00",
+  "movers": [
+    {
+      "name": "Layer 1",
+      "change_pct": -25.8,
+      "direction": "down",
+      "market_cap": 2523838608632.87
+    },
+    {
+      "name": "Liquid Staking",
+      "change_pct": -23.0,
+      "direction": "down",
+      "market_cap": 1384710136.0
+    },
+    {
+      "name": "Bitcoin",
+      "change_pct": -22.6,
+      "direction": "down",
+      "market_cap": 4241402367.68
+    },
+    {
+      "name": "Metaverse",
+      "change_pct": -22.5,
+      "direction": "down",
+      "market_cap": 1285134378.24
+    },
+    {
+      "name": "Restaking",
+      "change_pct": -20.2,
+      "direction": "down",
+      "market_cap": 1227302353.44
+    },
+    {
+      "name": "Meme",
+      "change_pct": -20.1,
+      "direction": "down",
+      "market_cap": 19164156590.22
+    },
+    {
+      "name": "IA",
+      "change_pct": -19.8,
+      "direction": "down",
+      "market_cap": 16114315904.88
+    },
+    {
+      "name": "DePIN",
+      "change_pct": -19.5,
+      "direction": "down",
+      "market_cap": 5844244790.86
+    },
+    {
+      "name": "GameFi",
+      "change_pct": -19.3,
+      "direction": "down",
+      "market_cap": 3808440320.06
+    },
+    {
+      "name": "SocialFi",
+      "change_pct": -18.0,
+      "direction": "down",
+      "market_cap": 1064593036.97
+    },
+    {
+      "name": "Layer 2",
+      "change_pct": -16.9,
+      "direction": "down",
+      "market_cap": 6594226761.6
+    },
+    {
+      "name": "DeFi",
+      "change_pct": -15.2,
+      "direction": "down",
+      "market_cap": 50613948091.25
+    }
+  ],
   "emerging": [
     {
+      "name": "Tokenized Non-US Government Securities",
+      "change_pct": 48279.2,
+      "market_cap": 479971266.5683221
+    },
+    {
       "name": "Securitize Ecosystem",
-      "change_pct": 1000.8,
-      "market_cap": 1870422034.9174132
+      "change_pct": 1061.4,
+      "market_cap": 1958840463.857849
     },
     {
       "name": "Binance Buildkey TGE",
-      "change_pct": 142.5,
-      "market_cap": 80615742.21419227
+      "change_pct": 114.6,
+      "market_cap": 68762560.63416244
     },
     {
       "name": "Nest Ecosystem",
-      "change_pct": 45.1,
-      "market_cap": 187424696.11435598
+      "change_pct": 46.6,
+      "market_cap": 187840179.38740015
     },
     {
-      "name": "Fan Token",
-      "change_pct": 28.4,
-      "market_cap": 138065264.69815668
+      "name": "Quantum-Resistant",
+      "change_pct": 34.0,
+      "market_cap": 19232542067.319695
     }
   ]
 }
