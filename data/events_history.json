@@ -2378,5 +2378,25 @@
         "source": "Cointelegraph"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "events": [
+      {
+        "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
+        "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
+        "link": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
+        "source": "CoinDesk"
+      },
+      {
+        "title": "Projet d’enlèvement de Kylian Mbappé : un mode opératoire qui rappelle les cryptorapts",
+        "link": "https://cryptoast.fr/projet-enlevement-kylian-mbappe-cryptorapts/",
+        "source": "Cryptoast"
+      }
+    ]
   }
 ]

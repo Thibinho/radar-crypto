@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-06T15:21:13.740010+00:00",
+  "generated_at": "2026-12-07T18:41:09.342878+00:00",
   "movers": [
     {
-      "name": "Layer 1",
-      "change_pct": -20.1,
+      "name": "Liquid Staking",
+      "change_pct": -17.5,
       "direction": "down",
-      "market_cap": 2740039852376.04
+      "market_cap": 1494519753.76
     },
     {
-      "name": "Liquid Staking",
-      "change_pct": -16.3,
+      "name": "Layer 1",
+      "change_pct": -15.8,
       "direction": "down",
-      "market_cap": 1509488829.42
+      "market_cap": 2828739159064.12
     }
   ],
   "emerging": [
     {
       "name": "Tokenized Non-US Government Securities",
-      "change_pct": 51937.5,
-      "market_cap": 480030174.0834778
+      "change_pct": 45258.4,
+      "market_cap": 485673893.5030474
     },
     {
       "name": "Securitize Ecosystem",
       "change_pct": 1061.4,
-      "market_cap": 1958839695.863742
+      "market_cap": 1958874110.7895546
     },
     {
-      "name": "Legal",
-      "change_pct": 102.8,
-      "market_cap": 65395494.44791685
+      "name": "Game Studio",
+      "change_pct": 78.9,
+      "market_cap": 55011848.23141052
     },
     {
-      "name": "Binance Buildkey TGE",
-      "change_pct": 92.5,
-      "market_cap": 65104985.76666105
+      "name": "Nest Ecosystem",
+      "change_pct": 38.5,
+      "market_cap": 179301182.36946493
     },
     {
       "name": "Quantum-Resistant",
-      "change_pct": 55.5,
-      "market_cap": 22598177724.436707
+      "change_pct": 38.3,
+      "market_cap": 20920329454.436993
     }
   ]
 }
