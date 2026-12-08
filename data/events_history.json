@@ -2398,5 +2398,25 @@
         "source": "Cryptoast"
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "events": [
+      {
+        "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
+        "link": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
+        "source": "CoinDesk"
+      },
+      {
+        "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+        "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
+        "link": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
+        "source": "CoinDesk"
+      }
+    ]
   }
 ]

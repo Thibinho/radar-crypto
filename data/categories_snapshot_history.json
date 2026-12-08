@@ -1,1538 +1,5 @@
 [
   {
-    "date": "2026-10-08",
-    "categories": {
-      "smart-contract-platform": {
-        "name": "Smart Contract Platform",
-        "market_cap": 2424509445721.9893
-      },
-      "layer-1": {
-        "name": "Layer 1 (L1)",
-        "market_cap": 2387742793397.8164
-      },
-      "proof-of-work-pow": {
-        "name": "Proof of Work (PoW)",
-        "market_cap": 1715804437809.142
-      },
-      "world-liberty-financial-portfolio": {
-        "name": "World Liberty Financial Portfolio",
-        "market_cap": 627704043960.1434
-      },
-      "proof-of-stake-pos": {
-        "name": "Proof of Stake (PoS)",
-        "market_cap": 568554253846.9293
-      },
-      "made-in-usa": {
-        "name": "Made in USA",
-        "market_cap": 360672935634.28
-      },
-      "stablecoins": {
-        "name": "Stablecoins",
-        "market_cap": 292892531344.11053
-      },
-      "usd-stablecoin": {
-        "name": "USD Stablecoin",
-        "market_cap": 290029685293.88684
-      },
-      "fiat-backed-stablecoin": {
-        "name": "Fiat-backed Stablecoin",
-        "market_cap": 278267352752.5728
-      },
-      "exchange-based-tokens": {
-        "name": "Exchange-based Tokens",
-        "market_cap": 167338098860.6236
-      },
-      "alleged-sec-securities": {
-        "name": "Alleged SEC Securities",
-        "market_cap": 150242982728.58496
-      },
-      "made-in-china": {
-        "name": "Made in China",
-        "market_cap": 146551286113.60416
-      },
-      "centralized-exchange-token-cex": {
-        "name": "Centralized Exchange (CEX) Token",
-        "market_cap": 131916023999.07301
-      },
-      "base-native": {
-        "name": "Base Native",
-        "market_cap": 114517867607.50612
-      },
-      "decentralized-finance-defi": {
-        "name": "Decentralized Finance (DeFi)",
-        "market_cap": 84168758638.7904
-      },
-      "coinlist-launchpad": {
-        "name": "CoinList Launchpad",
-        "market_cap": 82510216682.5029
-      },
-      "real-world-assets-rwa": {
-        "name": "Real World Assets (RWA)",
-        "market_cap": 76758599678.39711
-      },
-      "mica-compliant-stablecoin": {
-        "name": "MiCA-Compliant Stablecoin",
-        "market_cap": 74289448154.22156
-      },
-      "genius-act-compliant-stablecoin": {
-        "name": "GENIUS Act Compliant Stablecoin",
-        "market_cap": 73750265117.33801
-      },
-      "privacy": {
-        "name": "Privacy",
-        "market_cap": 56557125303.44868
-      },
-      "governance": {
-        "name": "Governance",
-        "market_cap": 49542652581.98533
-      },
-      "tokenized-products": {
-        "name": "Tokenized Assets",
-        "market_cap": 47924650772.99497
-      },
-      "decentralized-exchange": {
-        "name": "Decentralized Exchange (DEX)",
-        "market_cap": 36805766458.21728
-      },
-      "meme-token": {
-        "name": "Meme",
-        "market_cap": 32650581496.072197
-      },
-      "privacy-coins": {
-        "name": "Privacy Coins",
-        "market_cap": 31445123117.28388
-      },
-      "infrastructure": {
-        "name": "Infrastructure",
-        "market_cap": 29378586397.764076
-      },
-      "decentralized-perpetuals": {
-        "name": "Perpetuals",
-        "market_cap": 25612676483.813213
-      },
-      "zero-knowledge-zk": {
-        "name": "Zero Knowledge (ZK)",
-        "market_cap": 24867554076.01914
-      },
-      "artificial-intelligence": {
-        "name": "Artificial Intelligence (AI)",
-        "market_cap": 24843946775.707237
-      },
-      "tokenized-private-credit": {
-        "name": "Tokenized Private Credit",
-        "market_cap": 24052747569.756092
-      },
-      "binance-alpha-spotlight": {
-        "name": "Binance Alpha Spotlight",
-        "market_cap": 23669523554.482285
-      },
-      "quantum-resistant": {
-        "name": "Quantum-Resistant",
-        "market_cap": 22454250869.73948
-      },
-      "decentralized-derivatives": {
-        "name": "Derivatives",
-        "market_cap": 21625806414.04589
-      },
-      "privacy-infrastructure": {
-        "name": "Privacy Infrastructure",
-        "market_cap": 19305108167.574448
-      },
-      "dog-themed-coins": {
-        "name": "Dog-Themed",
-        "market_cap": 18330073899.082504
-      },
-      "chain-abstraction": {
-        "name": "Chain Abstraction",
-        "market_cap": 16499217168.33882
-      },
-      "4chan-themed": {
-        "name": "4chan-Themed",
-        "market_cap": 16406984052.641907
-      },
-      "yzi-labs-portfolio": {
-        "name": "YZi Labs (Prev. Binance Labs) Portfolio",
-        "market_cap": 15137298139.683214
-      },
-      "yield-farming": {
-        "name": "Yield Farming",
-        "market_cap": 15007945097.37016
-      },
-      "elon-musk-inspired-coins": {
-        "name": "Elon Musk-Inspired",
-        "market_cap": 13636986771.950823
-      },
-      "rwa-protocol": {
-        "name": "RWA Protocol",
-        "market_cap": 13378140375.007475
-      },
-      "cross-chain-communication": {
-        "name": "Cross-chain Communication",
-        "market_cap": 11733610403.947866
-      },
-      "automated-market-maker-amm": {
-        "name": "Automated Market Maker (AMM)",
-        "market_cap": 11247446651.142633
-      },
-      "oracle": {
-        "name": "Oracle",
-        "market_cap": 10894435170.106619
-      },
-      "depin": {
-        "name": "DePIN",
-        "market_cap": 10679857845.166687
-      },
-      "x402-ecosystem": {
-        "name": "x402 Ecosystem",
-        "market_cap": 10662815523.207106
-      },
-      "layer-2": {
-        "name": "Layer 2 (L2)",
-        "market_cap": 10469304085.98307
-      },
-      "stablecoin-issuer": {
-        "name": "Stablecoin Issuer",
-        "market_cap": 10192465369.309086
-      },
-      "tokenized-treasuries": {
-        "name": "Tokenized Treasuries",
-        "market_cap": 9439973504.188444
-      },
-      "binance-launchpool": {
-        "name": "Binance Launchpool",
-        "market_cap": 9204882319.252483
-      },
-      "privacy-blockchain": {
-        "name": "Privacy Blockchain",
-        "market_cap": 8379343833.584606
-      },
-      "defi-pulse-index-dpi": {
-        "name": "Index Coop Defi Index",
-        "market_cap": 8239156422.698264
-      },
-      "gambling": {
-        "name": "Gambling (GambleFi)",
-        "market_cap": 8174013782.883141
-      },
-      "decentralized-options": {
-        "name": "Options",
-        "market_cap": 7910133483.391959
-      },
-      "data-availability": {
-        "name": "Data Availability",
-        "market_cap": 7731358155.054462
-      },
-      "prediction-markets": {
-        "name": "Prediction Markets",
-        "market_cap": 7593717374.619423
-      },
-      "launchpad": {
-        "name": "Launchpad",
-        "market_cap": 7149422346.872661
-      },
-      "trump-affiliated-tokens": {
-        "name": "Trump-Affiliated",
-        "market_cap": 6752730323.2337055
-      },
-      "bitcoin-fork": {
-        "name": "Bitcoin Fork",
-        "market_cap": 6444488742.795258
-      },
-      "tokenized-commodities": {
-        "name": "Tokenized Commodities",
-        "market_cap": 6112689005.167889
-      },
-      "lending-borrowing": {
-        "name": "Lending/Borrowing Protocols",
-        "market_cap": 5978015880.281008
-      },
-      "tokenized-gold": {
-        "name": "Tokenized Gold",
-        "market_cap": 5849317692.631623
-      },
-      "non-fungible-tokens-nft": {
-        "name": "NFT",
-        "market_cap": 5717252179.268443
-      },
-      "directed-acyclic-graph-dag": {
-        "name": "Directed Acyclic Graph (DAG)",
-        "market_cap": 5573626981.4253845
-      },
-      "crypto-backed-stablecoin": {
-        "name": "Crypto-backed Stablecoin",
-        "market_cap": 4891580283.73652
-      },
-      "layer-0-l0": {
-        "name": "Layer 0 (L0)",
-        "market_cap": 4714008360.626337
-      },
-      "gaming": {
-        "name": "Gaming (GameFi)",
-        "market_cap": 4030633280.026708
-      },
-      "crypto-card-issuer": {
-        "name": "Crypto Card Issuer",
-        "market_cap": 3928504767.361089
-      },
-      "ai-agents": {
-        "name": "AI Agents",
-        "market_cap": 3717155835.1387806
-      },
-      "solana-meme-coins": {
-        "name": "Solana Meme",
-        "market_cap": 3405266955.3060584
-      },
-      "socialfi": {
-        "name": "SocialFi",
-        "market_cap": 3242383684.6663513
-      },
-      "tokenized-money-market-fund-mmfs": {
-        "name": "Tokenized Money Market Fund (MMFs)",
-        "market_cap": 3168176095.3032417
-      },
-      "ai-applications": {
-        "name": "AI Applications",
-        "market_cap": 3021682555.103955
-      },
-      "neobank": {
-        "name": "Neobank",
-        "market_cap": 2998472794.3974605
-      },
-      "yield-bearing-stablecoins": {
-        "name": "Yield-Bearing Stablecoin",
-        "market_cap": 2937652785.979084
-      },
-      "wallets": {
-        "name": "Wallets",
-        "market_cap": 2906322565.7364593
-      },
-      "binance-launchpad": {
-        "name": "Binance Launchpad",
-        "market_cap": 2864631714.0450172
-      },
-      "binance-hodler-airdrops": {
-        "name": "Binance HODLer Airdrops",
-        "market_cap": 2747992241.6089573
-      },
-      "yield-bearing-tokens": {
-        "name": "Yield-Bearing Tokens",
-        "market_cap": 2723638448.14105
-      },
-      "identity": {
-        "name": "Decentralized Identifier (DID)",
-        "market_cap": 2648186629.8554463
-      },
-      "binance-wallet-ido": {
-        "name": "Binance Wallet IDO",
-        "market_cap": 2602553946.6627927
-      },
-      "metaverse": {
-        "name": "Metaverse",
-        "market_cap": 2567027357.1990595
-      },
-      "tokenized-stock": {
-        "name": "Tokenized Stocks",
-        "market_cap": 2536400463.418773
-      },
-      "rollup": {
-        "name": "Rollup",
-        "market_cap": 2480093403.6729712
-      },
-      "superchain-ecosystem": {
-        "name": "Optimism Superchain Ecosystem",
-        "market_cap": 2385279424.6412024
-      },
-      "payment-solutions": {
-        "name": "Payment Solutions",
-        "market_cap": 2372696190.0719023
-      },
-      "us-treasury-backed-stablecoin": {
-        "name": "US Treasury-backed Stablecoin",
-        "market_cap": 2318765424.743737
-      },
-      "frog-themed-coins": {
-        "name": "Frog-Themed",
-        "market_cap": 2268880032.771574
-      },
-      "the-boy-s-club": {
-        "name": "The Boy’s Club",
-        "market_cap": 2137196560.7725775
-      },
-      "storage": {
-        "name": "Storage",
-        "market_cap": 2048039459.2516236
-      },
-      "play-to-earn": {
-        "name": "Play To Earn",
-        "market_cap": 1973221750.781572
-      },
-      "ai-framework": {
-        "name": "AI Framework",
-        "market_cap": 1953574467.828642
-      },
-      "synthetic-dollar": {
-        "name": "Synthetic Dollar",
-        "market_cap": 1944904579.7834926
-      },
-      "analytics": {
-        "name": "Analytics",
-        "market_cap": 1801810711.2320063
-      },
-      "morpho-ecosystem": {
-        "name": "Morpho Ecosystem",
-        "market_cap": 1728311697.4143512
-      },
-      "liquid-staking": {
-        "name": "Liquid Staking",
-        "market_cap": 1706958674.3589149
-      },
-      "tokenized-credit": {
-        "name": "Tokenized Credit",
-        "market_cap": 1693419810.4525948
-      },
-      "sidechain": {
-        "name": "SideChain",
-        "market_cap": 1673893947.5475757
-      },
-      "algorithmic-stablecoin": {
-        "name": "Algorithmic Stablecoin",
-        "market_cap": 1625765014.0432346
-      },
-      "dex-aggregator": {
-        "name": "Dex Aggregator",
-        "market_cap": 1572408608.8951209
-      },
-      "restaking": {
-        "name": "Restaking",
-        "market_cap": 1501139772.5018642
-      },
-      "masternodes": {
-        "name": "Masternodes",
-        "market_cap": 1417819249.875527
-      },
-      "ai-agent-launchpad": {
-        "name": "AI Agent Launchpad",
-        "market_cap": 1392861380.1020298
-      },
-      "pump-fun": {
-        "name": "Pump.fun Ecosystem",
-        "market_cap": 1322329285.3100994
-      },
-      "bitcoin-layer-2": {
-        "name": "Bitcoin Sidechains",
-        "market_cap": 1310875565.6767135
-      },
-      "internet-of-things-iot": {
-        "name": "Internet of Things (IOT)",
-        "market_cap": 1287129566.2604756
-      },
-      "bittensor-subnets": {
-        "name": "Bittensor Subnets",
-        "market_cap": 1266466131.9165378
-      },
-      "venice-ecosystem": {
-        "name": "Venice Ecosystem",
-        "market_cap": 1225936048.877074
-      },
-      "liquid-staking-governance-tokens": {
-        "name": "Liquid Staking Governance Tokens",
-        "market_cap": 1147180863.6671503
-      },
-      "gaming-blockchains": {
-        "name": "Gaming Blockchains",
-        "market_cap": 1134801602.0536368
-      },
-      "liquid-restaking-governance-token": {
-        "name": "Liquid Restaking Governance Tokens",
-        "market_cap": 1117686155.6404948
-      },
-      "mobile-mining": {
-        "name": "Mobile Mining",
-        "market_cap": 1002048217.538056
-      },
-      "ondo-tokenized-assets": {
-        "name": "Ondo Tokenized Assets",
-        "market_cap": 987573935.1731844
-      },
-      "tradable-ecosystem": {
-        "name": "Tradable Ecosystem",
-        "market_cap": 978569053.634195
-      },
-      "xstocks-ecosystem": {
-        "name": "BackedFi xStocks Ecosystem",
-        "market_cap": 934512700.897297
-      },
-      "name-service": {
-        "name": "Name Service",
-        "market_cap": 888626228.8559945
-      },
-      "robotics": {
-        "name": "Robotics",
-        "market_cap": 887864141.7365499
-      },
-      "curve-ecosystem": {
-        "name": "Curve Ecosystem",
-        "market_cap": 872960789.9775481
-      },
-      "ip-meme": {
-        "name": "IP Meme",
-        "market_cap": 869423803.7648818
-      },
-      "parallel-evm": {
-        "name": "Parallelized EVM",
-        "market_cap": 861221920.2152804
-      },
-      "btcfi": {
-        "name": "BTCfi Protocol",
-        "market_cap": 855814900.2475897
-      },
-      "gaming-utility-token": {
-        "name": "Gaming Utility Token",
-        "market_cap": 835264981.2936155
-      },
-      "defai": {
-        "name": "DeFAI",
-        "market_cap": 813292401.1955929
-      },
-      "superstate-ecosystem": {
-        "name": "Superstate Ecosystem",
-        "market_cap": 796905387.167051
-      },
-      "airdropped-tokens-by-nft-projects": {
-        "name": "Airdropped Tokens by NFT Projects",
-        "market_cap": 792100126.8186656
-      },
-      "eur-stablecoin": {
-        "name": "EUR Stablecoin",
-        "market_cap": 780447758.4737655
-      },
-      "bstocks-ecosystem": {
-        "name": "bStocks Ecosystem",
-        "market_cap": 770858095.3402472
-      },
-      "chinese-meme": {
-        "name": "Chinese Meme",
-        "market_cap": 719328497.1665202
-      },
-      "four-meme-ecosystem": {
-        "name": "Four.meme Ecosystem (BNB Memes)",
-        "market_cap": 710147040.8155502
-      },
-      "politifi": {
-        "name": "PolitiFi",
-        "market_cap": 698418961.5118144
-      },
-      "ether-fi-ecosystem": {
-        "name": "Ether.fi Ecosystem",
-        "market_cap": 692572964.4809757
-      },
-      "modular-blockchain": {
-        "name": "Modular Blockchain",
-        "market_cap": 691390820.1496277
-      },
-      "cat-themed-coins": {
-        "name": "Cat-Themed",
-        "market_cap": 688171387.5666006
-      },
-      "vpn": {
-        "name": "VPN",
-        "market_cap": 610070574.1648636
-      },
-      "tokenized-exchange-traded-product-etps": {
-        "name": "Tokenized Exchange-Traded Product (ETPs)",
-        "market_cap": 588824895.64009
-      },
-      "tokenized-exchange-traded-funds-etfs": {
-        "name": "Tokenized Exchange-Traded Funds (ETFs)",
-        "market_cap": 588798222.1673012
-      },
-      "mev-protection": {
-        "name": "MEV Protection",
-        "market_cap": 584518409.6265696
-      },
-      "virtuals-protocol-ecosystem": {
-        "name": "Virtuals Protocol Ecosystem",
-        "market_cap": 569148417.2075717
-      },
-      "bridge-governance-tokens": {
-        "name": "Bridge Governance Tokens",
-        "market_cap": 554508405.5668161
-      },
-      "robinhood-chain-meme": {
-        "name": "Robinhood Chain Meme",
-        "market_cap": 553011665.0915288
-      },
-      "gaming-governance-token": {
-        "name": "Gaming Governance Token",
-        "market_cap": 538381072.694384
-      },
-      "telegram_apps": {
-        "name": "Telegram Apps",
-        "market_cap": 518974445.9320312
-      },
-      "entertainment": {
-        "name": "Entertainment",
-        "market_cap": 504074910.9156235
-      },
-      "lsdfi": {
-        "name": "LSDFi",
-        "market_cap": 501202846.6097555
-      },
-      "ai-meme-coins": {
-        "name": "AI Meme",
-        "market_cap": 500343726.5085611
-      },
-      "murad-picks": {
-        "name": "Murad Picks",
-        "market_cap": 479562103.51480037
-      },
-      "rub-stablecoin": {
-        "name": "RUB Stablecoin",
-        "market_cap": 455259269.6442463
-      },
-      "buidlpad-launchpad": {
-        "name": "Buidlpad Launchpad",
-        "market_cap": 455031715.37117094
-      },
-      "bridged-tokens": {
-        "name": "Bridged-Tokens",
-        "market_cap": 439402270.5566348
-      },
-      "simulation-games": {
-        "name": "Simulation Games",
-        "market_cap": 430083018.8690604
-      },
-      "echo-launchpad": {
-        "name": "Echo Launchpad",
-        "market_cap": 425532672.89650387
-      },
-      "fixed-interest": {
-        "name": "Fixed Interest",
-        "market_cap": 409750342.621191
-      },
-      "sports": {
-        "name": "Sports",
-        "market_cap": 393523957.96053654
-      },
-      "lrtfi": {
-        "name": "LRTfi",
-        "market_cap": 389803152.9308888
-      },
-      "yield-tokenization": {
-        "name": "Yield Tokenization Protocol",
-        "market_cap": 389160790.108977
-      },
-      "cefi": {
-        "name": "CeFi",
-        "market_cap": 384733693.11687565
-      },
-      "yield-aggregator": {
-        "name": "Yield Aggregator",
-        "market_cap": 383265930.3767624
-      },
-      "stock-market-themed": {
-        "name": "Stock market-themed",
-        "market_cap": 374783728.98662317
-      },
-      "rpg": {
-        "name": "RPG",
-        "market_cap": 373211813.5344623
-      },
-      "decentralized-science-desci": {
-        "name": "Decentralized Science (DeSci)",
-        "market_cap": 370547171.9461689
-      },
-      "asset-backed-tokens": {
-        "name": "Crypto-Backed Tokens",
-        "market_cap": 364075804.59128994
-      },
-      "account-abstraction": {
-        "name": "Account Abstraction",
-        "market_cap": 357502931.3265325
-      },
-      "timefi": {
-        "name": "TimeFi",
-        "market_cap": 355103638.8509876
-      },
-      "intent": {
-        "name": "Intent",
-        "market_cap": 319646233.45802987
-      },
-      "synthetic-issuer": {
-        "name": "Synthetic Issuer",
-        "market_cap": 314154105.5524743
-      },
-      "synthetic": {
-        "name": "Synthetic",
-        "market_cap": 309625328.9921526
-      },
-      "gaming-platform": {
-        "name": "Gaming Platform",
-        "market_cap": 302610689.31160384
-      },
-      "base-meme-coins": {
-        "name": "Base Meme",
-        "market_cap": 295459792.87896526
-      },
-      "tokenfi-launchpad": {
-        "name": "TokenFi Launchpad",
-        "market_cap": 288436296.6957839
-      },
-      "pons-launchpad": {
-        "name": "Pons Launchpad",
-        "market_cap": 287142530.7511968
-      },
-      "breeding": {
-        "name": "Breeding",
-        "market_cap": 282045682.4934706
-      },
-      "infofi": {
-        "name": "InfoFi",
-        "market_cap": 279756701.49959075
-      },
-      "seigniorage": {
-        "name": "Seigniorage",
-        "market_cap": 275902098.186652
-      },
-      "on-chain-gaming": {
-        "name": "On-chain Gaming",
-        "market_cap": 273529731.9036004
-      },
-      "midas-liquid-yield-tokens": {
-        "name": "Midas Liquid Yield Tokens",
-        "market_cap": 264040155.90210867
-      },
-      "card-games": {
-        "name": "Card Games",
-        "market_cap": 256709650.86705706
-      },
-      "trading-card-rwa-platform": {
-        "name": "Trading Card RWA Platform",
-        "market_cap": 247671638.39233086
-      },
-      "yield-optimizer": {
-        "name": "Yield Optimizer",
-        "market_cap": 245836600.89326054
-      },
-      "avalanche-subnet": {
-        "name": "Avalanche L1",
-        "market_cap": 239508554.15149707
-      },
-      "axie-infinity": {
-        "name": "Axie Infinity Ecosystem",
-        "market_cap": 235062649.81293234
-      },
-      "gaming-marketplace": {
-        "name": "Gaming Marketplace",
-        "market_cap": 231879977.07211208
-      },
-      "tokenized-silver": {
-        "name": "Tokenized Silver",
-        "market_cap": 225151982.70924747
-      },
-      "bank-issued-stablecoin": {
-        "name": "Bank-Issued Stablecoin",
-        "market_cap": 224556032.47942647
-      },
-      "metagovernance": {
-        "name": "Metagovernance",
-        "market_cap": 212877641.67190588
-      },
-      "cybersecurity": {
-        "name": "Cybersecurity",
-        "market_cap": 205599364.82897612
-      },
-      "rollups-as-a-service-raas": {
-        "name": "Rollups-as-a-Service (RaaS)",
-        "market_cap": 201721546.99677068
-      },
-      "letsbonk-fun-ecosystem": {
-        "name": "BONK.fun Ecosystem",
-        "market_cap": 200744091.8891374
-      },
-      "insurance": {
-        "name": "Insurance",
-        "market_cap": 189007021.92685094
-      },
-      "wojak-themed": {
-        "name": "Wojak-Themed",
-        "market_cap": 188705254.52059463
-      },
-      "impossible-launchpad": {
-        "name": "Impossible Finance Launchpad",
-        "market_cap": 186576378.22253212
-      },
-      "synths": {
-        "name": "Synthetic Asset",
-        "market_cap": 185867216.93529502
-      },
-      "communication": {
-        "name": "Communication",
-        "market_cap": 185176825.6737483
-      },
-      "securitize-ecosystem": {
-        "name": "Securitize Ecosystem",
-        "market_cap": 181097405.15551463
-      },
-      "appchains": {
-        "name": "Appchains",
-        "market_cap": 180250641.3039812
-      },
-      "quest-to-earn": {
-        "name": "Quest-to-Earn",
-        "market_cap": 179245279.1541095
-      },
-      "nft-marketplace": {
-        "name": "NFT Marketplace",
-        "market_cap": 175090496.81684014
-      },
-      "terminal-of-truths": {
-        "name": "Terminal of Truths",
-        "market_cap": 174092237.78055665
-      },
-      "hybrid-token-standards": {
-        "name": "Hybrid Token Standards",
-        "market_cap": 164974754.21979395
-      },
-      "jpy-stablecoin": {
-        "name": "JPY Stablecoin",
-        "market_cap": 157061048.01054353
-      },
-      "long-launchpad": {
-        "name": "Long Launchpad",
-        "market_cap": 154995088.50024995
-      },
-      "yearn-yfi-partnerships-mergers": {
-        "name": "Yearn Ecosystem",
-        "market_cap": 153539693.37633082
-      },
-      "fan-token": {
-        "name": "Fan Token",
-        "market_cap": 152414285.4994031
-      },
-      "inscriptions": {
-        "name": "Inscriptions",
-        "market_cap": 152304784.71339387
-      },
-      "robinhood-chain-stocks-ecosystem": {
-        "name": "Robinhood Chain Stocks Ecosystem",
-        "market_cap": 149611679.1147302
-      },
-      "reality-ecosystem": {
-        "name": "Reality Ecosystem",
-        "market_cap": 144337269.61622658
-      },
-      "nftfi": {
-        "name": "NFTFi",
-        "market_cap": 140110614.24598077
-      },
-      "arcade-games": {
-        "name": "Arcade Games",
-        "market_cap": 136038392.08554035
-      },
-      "remora-markets-tokenized-rstocks": {
-        "name": "Remora Markets Tokenized rStocks",
-        "market_cap": 133527486.56821704
-      },
-      "nest-ecosystem": {
-        "name": "Nest Ecosystem",
-        "market_cap": 130148530.96069399
-      },
-      "celebrity-themed-coins": {
-        "name": "Celebrity-Themed",
-        "market_cap": 128114061.14491625
-      },
-      "energy": {
-        "name": "Energy",
-        "market_cap": 122388641.39091326
-      },
-      "ton-meme-coins": {
-        "name": "TON Meme",
-        "market_cap": 121656710.3836369
-      },
-      "parody-meme-coins": {
-        "name": "Parody Meme",
-        "market_cap": 121462793.72372465
-      },
-      "brc-20": {
-        "name": "BRC-20",
-        "market_cap": 116689365.52454197
-      },
-      "runes": {
-        "name": "Runes",
-        "market_cap": 114387910.49997632
-      },
-      "bitcoin-meme": {
-        "name": "Bitcoin Meme",
-        "market_cap": 113975122.54849672
-      },
-      "real-estate": {
-        "name": "Tokenized Real Estate",
-        "market_cap": 113828332.77761012
-      },
-      "zoo-themed": {
-        "name": "Zoo-Themed",
-        "market_cap": 111781982.15979403
-      },
-      "capital-launchpad": {
-        "name": "Capital Launchpad (Kaito)",
-        "market_cap": 109791364.79874177
-      },
-      "olympus-pro": {
-        "name": "Olympus Pro Ecosystem",
-        "market_cap": 105310446.79757354
-      },
-      "layer-3-l3": {
-        "name": "Layer 3 (L3)",
-        "market_cap": 104285583.74978475
-      },
-      "tap-to-earn": {
-        "name": "Tap to Earn",
-        "market_cap": 102442917.66533355
-      },
-      "prediction-market-tools": {
-        "name": "Prediction Market Tools",
-        "market_cap": 99156415.24756594
-      },
-      "unitas-ecosystem": {
-        "name": "Unitas Ecosystem",
-        "market_cap": 96092152.17350096
-      },
-      "clanker-ecosystem": {
-        "name": "Clanker Ecosystem",
-        "market_cap": 94934251.16118036
-      },
-      "daomaker-ecosystem": {
-        "name": "DaoMaker Launchpad",
-        "market_cap": 91093051.91332199
-      },
-      "music": {
-        "name": "Music",
-        "market_cap": 85185335.25033905
-      },
-      "retail": {
-        "name": "Retail",
-        "market_cap": 80889165.01604238
-      },
-      "ip": {
-        "name": "IP",
-        "market_cap": 78251740.6687865
-      },
-      "tiktok-meme": {
-        "name": "TikTok Meme",
-        "market_cap": 73846207.648352
-      },
-      "bridged-stablecoins": {
-        "name": "Bridged Stablecoin",
-        "market_cap": 71285758.54476199
-      },
-      "bridged-dai": {
-        "name": "Bridged DAI",
-        "market_cap": 71267115.71875219
-      },
-      "farcaster-ecosystem": {
-        "name": "Farcaster Ecosystem",
-        "market_cap": 69945846.44828482
-      },
-      "eco-friendly": {
-        "name": "Regenerative Finance (ReFi)",
-        "market_cap": 67349736.69207732
-      },
-      "education": {
-        "name": "Education",
-        "market_cap": 66550782.875353515
-      },
-      "tokenized-pre-ipo-stocks": {
-        "name": "Tokenized Pre-IPO Stocks",
-        "market_cap": 66249280.07216966
-      },
-      "legal": {
-        "name": "Legal",
-        "market_cap": 65899937.09747549
-      },
-      "marketing": {
-        "name": "Marketing",
-        "market_cap": 65804680.66458531
-      },
-      "decentralized-social-media-desoc": {
-        "name": "Decentralized Social Media (DeSOC)",
-        "market_cap": 65422344.70002566
-      },
-      "tokenized-commodity-exchange-traded-products-etps": {
-        "name": "Tokenized Commodity Exchange-Traded Products (ETPs)",
-        "market_cap": 64468791.178415835
-      },
-      "e-commerce": {
-        "name": "E-commerce",
-        "market_cap": 63721408.50119357
-      },
-      "charity": {
-        "name": "Charity",
-        "market_cap": 62848440.30790365
-      },
-      "adventure-games": {
-        "name": "Adventure Games",
-        "market_cap": 61274281.99918385
-      },
-      "token-2022": {
-        "name": "Solana Token-2022",
-        "market_cap": 60186686.65917421
-      },
-      "augmented-reality": {
-        "name": "Augmented Reality",
-        "market_cap": 59718540.77339087
-      },
-      "ansem-io-ecosystem": {
-        "name": "Ansem.io Ecosystem",
-        "market_cap": 58157419.08860316
-      },
-      "poolz-finance-launchpad": {
-        "name": "Poolz Finance Launchpad",
-        "market_cap": 56169928.897908546
-      },
-      "binance-megadrop": {
-        "name": "Binance Megadrop",
-        "market_cap": 55786985.503105834
-      },
-      "healthcare": {
-        "name": "Healthcare",
-        "market_cap": 54217103.70176174
-      },
-      "massively-multiplayer-online-mmo": {
-        "name": "MMO",
-        "market_cap": 51869566.22091713
-      },
-      "memorial-themed": {
-        "name": "Memorial Themed",
-        "market_cap": 49854746.3730066
-      },
-      "trading-bots": {
-        "name": "Trading Bots",
-        "market_cap": 47503473.48374075
-      },
-      "action-games": {
-        "name": "Action Games",
-        "market_cap": 47164706.1394084
-      },
-      "chf-stablecoin": {
-        "name": "CHF Stablecoin",
-        "market_cap": 47150413.77152872
-      },
-      "discord-bots": {
-        "name": "Discord Bots",
-        "market_cap": 43931537.73778666
-      },
-      "republic-tokenized-pre-ipo-assets": {
-        "name": "Republic Tokenized Pre-IPO Assets",
-        "market_cap": 43417556.47987751
-      },
-      "tourism": {
-        "name": "Tourism",
-        "market_cap": 43210878.75394851
-      },
-      "strategy-games": {
-        "name": "Strategy Games",
-        "market_cap": 40746676.30197337
-      },
-      "binance-buildkey-tge": {
-        "name": "Binance Buildkey TGE",
-        "market_cap": 40556764.70967451
-      },
-      "move-to-earn": {
-        "name": "Move To Earn",
-        "market_cap": 40525832.66588642
-      },
-      "baseline-ecosystem": {
-        "name": "Baseline Ecosystem",
-        "market_cap": 40102167.45839573
-      },
-      "rebase-tokens": {
-        "name": "Rebase Tokens",
-        "market_cap": 39389426.75928703
-      },
-      "game-studio": {
-        "name": "Game Studio",
-        "market_cap": 38545954.90884345
-      },
-      "liquid-staking-tokens": {
-        "name": "Liquid Staking Tokens",
-        "market_cap": 37748388.96510607
-      },
-      "ohm-fork": {
-        "name": "Ohm Fork",
-        "market_cap": 34764672.42558281
-      },
-      "stonk-ecosystem": {
-        "name": "Stonk Ecosystem",
-        "market_cap": 34500782.68408557
-      },
-      "defi-index": {
-        "name": "DeFi Index",
-        "market_cap": 32961506.28892785
-      },
-      "metadao-launchpad": {
-        "name": "MetaDAO Launchpad",
-        "market_cap": 32834632.509547606
-      },
-      "sports-games": {
-        "name": "Sports Games",
-        "market_cap": 29865279.882634453
-      },
-      "backpack-securities-ecosystem": {
-        "name": "Backpack Securities Ecosystem",
-        "market_cap": 29621444.81409144
-      },
-      "chaingpt-pad": {
-        "name": "ChainGPT Launchpad",
-        "market_cap": 27741687.2153251
-      },
-      "gbp-stablecoin": {
-        "name": "GBP Stablecoin",
-        "market_cap": 26876547.53705193
-      },
-      "guild-scholarship": {
-        "name": "Guild and Scholarship",
-        "market_cap": 26534447.299557466
-      },
-      "sticker-themed-coin": {
-        "name": "Sticker-Themed Coins",
-        "market_cap": 26103336.605798375
-      },
-      "anime-themed-coins": {
-        "name": "Anime-Themed",
-        "market_cap": 24761811.417623412
-      },
-      "pump-fund-portfolio": {
-        "name": "Pump Fund Portfolio",
-        "market_cap": 23067879.289771702
-      },
-      "prestocks-ecosystem": {
-        "name": "PreStocks Ecosystem",
-        "market_cap": 20299247.79709391
-      },
-      "hookr-fun-ecosystem": {
-        "name": "Hookr.fun Ecosystem",
-        "market_cap": 19718931.46540867
-      },
-      "sui-meme": {
-        "name": "Sui Meme",
-        "market_cap": 19582908.458681196
-      },
-      "cookie-launchpad": {
-        "name": "Cookie Launchpad",
-        "market_cap": 18669810.244290397
-      },
-      "coinbase-ecosystem": {
-        "name": "Coinbase Ecosystem",
-        "market_cap": 18433536.62273565
-      },
-      "shooting-games": {
-        "name": "Shooting Games",
-        "market_cap": 18342130.578259245
-      },
-      "virtual-reality": {
-        "name": "Virtual Reality",
-        "market_cap": 17332497.91375284
-      },
-      "yield-tokenization-product": {
-        "name": "Yield Tokenization Product",
-        "market_cap": 17106375.43045284
-      },
-      "bankr-ecosystem": {
-        "name": "Bankr Ecosystem",
-        "market_cap": 17044625.095355168
-      },
-      "mascot-themed": {
-        "name": "Mascot-Themed",
-        "market_cap": 16777700.720941212
-      },
-      "commodities-meme": {
-        "name": "Commodities Meme",
-        "market_cap": 16430404.019622052
-      },
-      "argus-launchpad": {
-        "name": "Argus Launchpad",
-        "market_cap": 14202564.701824185
-      },
-      "jupiter-dtf": {
-        "name": "Jupiter DTF Launchpad",
-        "market_cap": 14056606.756586278
-      },
-      "believe-app-ecosystem": {
-        "name": "Believe.app Ecosystem",
-        "market_cap": 13552056.365716528
-      },
-      "nft-strategy-flywheel": {
-        "name": "NFT Strategy Flywheel",
-        "market_cap": 13508734.71616762
-      },
-      "nftstrategy-ecosystem": {
-        "name": "NFTStrategy Ecosystem",
-        "market_cap": 13257185.65693823
-      },
-      "sgd-stablecoin": {
-        "name": "SGD Stablecoin",
-        "market_cap": 12911758.89924399
-      },
-      "wrapped-tokens": {
-        "name": "Wrapped-Tokens",
-        "market_cap": 12332127.08480722
-      },
-      "fractionalized-nft": {
-        "name": "Fractionalized NFT",
-        "market_cap": 11731357.745149957
-      },
-      "wall-street-bets-themed-coins": {
-        "name": "Wall Street Bets Themed",
-        "market_cap": 11061831.687897108
-      },
-      "tokensets": {
-        "name": "TokenSets Ecosystem",
-        "market_cap": 10096976.438847061
-      },
-      "paal-ai": {
-        "name": "PAAL AI Launchpad",
-        "market_cap": 9680951.915905137
-      },
-      "dinari-ecosystem": {
-        "name": "Dinari Ecosystem",
-        "market_cap": 9404863.82774001
-      },
-      "aud-stablecoin": {
-        "name": "AUD Stablecoin",
-        "market_cap": 9171992.334287953
-      },
-      "metals-io-ecosystem": {
-        "name": "Metals.io Ecosystem",
-        "market_cap": 8792813.113492304
-      },
-      "tokenized-uranium": {
-        "name": "Tokenized Uranium",
-        "market_cap": 8792813.113492304
-      },
-      "uniswap-v4-hooks": {
-        "name": "Uniswap v4 Hooks",
-        "market_cap": 8366036.987140539
-      },
-      "racing-games": {
-        "name": "Racing Games",
-        "market_cap": 8126278.249542078
-      },
-      "desci-meme": {
-        "name": "Desci Meme",
-        "market_cap": 7969841.104502829
-      },
-      "ondo-intelligent-portfolios": {
-        "name": "Ondo Intelligent Portfolios",
-        "market_cap": 7452994.045721043
-      },
-      "tron-meme": {
-        "name": "TRON Meme",
-        "market_cap": 7185179.311101453
-      },
-      "aktionariat-ecosystem": {
-        "name": "Aktionariat Ecosystem",
-        "market_cap": 6971395.978817
-      },
-      "camelot-launchpad": {
-        "name": "Camelot Launchpad",
-        "market_cap": 6826689.752206242
-      },
-      "reserve-ecosystem": {
-        "name": "Reserve Ecosystem",
-        "market_cap": 5930893.652762267
-      },
-      "cny-stablecoin": {
-        "name": "CNY Stablecoin",
-        "market_cap": 5834140.256104251
-      },
-      "nft-launchpad": {
-        "name": "NFT Launchpad",
-        "market_cap": 5637133.916610152
-      },
-      "four-meme-tokenized-stocks-4stock": {
-        "name": "Four.Meme Tokenized Stocks (4Stock)",
-        "market_cap": 5016800.593531031
-      },
-      "rwafi": {
-        "name": "RWAfi",
-        "market_cap": 4705143.643815016
-      },
-      "country-themed-meme-coins": {
-        "name": "Country-Themed Meme",
-        "market_cap": 4616372.706077891
-      },
-      "pools-launchpad": {
-        "name": "Pools Launchpad",
-        "market_cap": 4415822.938962064
-      },
-      "leveraged-token": {
-        "name": "Leveraged Token",
-        "market_cap": 4103017.0873210216
-      },
-      "gotchiverse": {
-        "name": "Gotchiverse",
-        "market_cap": 3320120.587460282
-      },
-      "sun-pump-ecosystem": {
-        "name": "Sun Pump Ecosystem",
-        "market_cap": 3263854.9921175097
-      },
-      "wormhole-assets": {
-        "name": "Wormhole Assets",
-        "market_cap": 2695933.74112255
-      },
-      "tessera-tokenized-pre-ipo-assets": {
-        "name": "Tessera Tokenized Pre-IPO Assets",
-        "market_cap": 2532475.7951982496
-      },
-      "moltbook-and-openclaw-themed": {
-        "name": "Moltbook and Openclaw-Themed",
-        "market_cap": 2214312.518702103
-      },
-      "commodity-backed-stablecoin": {
-        "name": "Commodity-backed Stablecoin",
-        "market_cap": 1944069.1706927554
-      },
-      "moonshot-ecosystem": {
-        "name": "Moonshot Ecosystem",
-        "market_cap": 1804476.939747408
-      },
-      "openserv-ecosystem": {
-        "name": "OpenServ Ecosystem",
-        "market_cap": 1763677.3769886089
-      },
-      "bagsapp-ecosystem": {
-        "name": "BagsApp Ecosystem",
-        "market_cap": 1746043.2837546282
-      },
-      "market-making-solution": {
-        "name": "Market-Making Solution",
-        "market_cap": 1663898.8521891795
-      },
-      "zora-creator-coins": {
-        "name": "Zora Creator",
-        "market_cap": 1642942.8145709937
-      },
-      "pump-fun-creator": {
-        "name": "Pump.fun Creator",
-        "market_cap": 1536429.0853662733
-      },
-      "drc-20": {
-        "name": "DRC-20",
-        "market_cap": 1508407.3480085996
-      },
-      "creatorbid-ecosystem": {
-        "name": "CreatorBid Ecosystem",
-        "market_cap": 1460487.2174979378
-      },
-      "fighting-games": {
-        "name": "Fighting Games",
-        "market_cap": 1428737.9730138201
-      },
-      "src-20": {
-        "name": "SRC-20",
-        "market_cap": 1374603.9389878013
-      },
-      "orynth-ecosystem": {
-        "name": "Orynth Ecosystem",
-        "market_cap": 1352159.458298834
-      },
-      "animal-racing": {
-        "name": "Animal Racing",
-        "market_cap": 1244115.5561861026
-      },
-      "st0x-ecosystem": {
-        "name": "ST0x Ecosystem",
-        "market_cap": 1199124.9569302918
-      },
-      "anchored-ecosystem": {
-        "name": "Anchored Ecosystem",
-        "market_cap": 1142627.1468525
-      },
-      "tokenized-non-us-government-securities": {
-        "name": "Tokenized Non-US Government Securities",
-        "market_cap": 1112695.3635959015
-      },
-      "etherfuse-ecosystem": {
-        "name": "Etherfuse Ecosystem",
-        "market_cap": 1112695.3635959015
-      },
-      "idr-stablecoin": {
-        "name": "IDR Stablecoin",
-        "market_cap": 1037619.6408466902
-      },
-      "christmas-themed": {
-        "name": "Christmas Themed",
-        "market_cap": 990589.1722247165
-      },
-      "erc-404": {
-        "name": "ERC 404",
-        "market_cap": 949266.2490321314
-      },
-      "yoink-fun-launchpad": {
-        "name": "Yoink.fun Launchpad",
-        "market_cap": 891264.5766661289
-      },
-      "krw-stablecoin": {
-        "name": "KRW Stablecoin",
-        "market_cap": 853909.4758492605
-      },
-      "zodiac-themed": {
-        "name": "Zodiac-Themed",
-        "market_cap": 674686.4816094402
-      },
-      "privacy-focused-browser": {
-        "name": "Privacy Browser",
-        "market_cap": 568992.145403462
-      },
-      "nft-index": {
-        "name": "NFT Index",
-        "market_cap": 513646.9488919822
-      },
-      "mxn-stablecoin": {
-        "name": "MXN Stablecoin",
-        "market_cap": 479208.88096327765
-      },
-      "realt-tokens": {
-        "name": "RealT Tokens",
-        "market_cap": 473295.47831127775
-      },
-      "pump-science-ecosystem": {
-        "name": "Pump Science Ecosystem",
-        "market_cap": 409111.5238837062
-      },
-      "america-fun-launchpad": {
-        "name": "America.fun Launchpad",
-        "market_cap": 408272.9781820238
-      },
-      "topblastdotlol-ecosystem": {
-        "name": "topblast.lol Ecosystem",
-        "market_cap": 397798.7104638646
-      },
-      "reddit-points": {
-        "name": "Reddit Points",
-        "market_cap": 352281.85359245085
-      },
-      "kommunitas": {
-        "name": "Kommunitas Launchpad",
-        "market_cap": 306525.8107273955
-      },
-      "stx-city-ecosystem": {
-        "name": "STX.CITY Ecosystem",
-        "market_cap": 283384.80930492753
-      },
-      "duck-themed-coins": {
-        "name": "Duck-Themed",
-        "market_cap": 276499.64708714164
-      },
-      "emoji-themed": {
-        "name": "Emoji-Themed",
-        "market_cap": 247239.586420061
-      },
-      "lp-tokens": {
-        "name": "LP Tokens",
-        "market_cap": 246029.90285037115
-      },
-      "hyperxpad-launchpad": {
-        "name": "HyperXpad Launchpad",
-        "market_cap": 204394.9249857825
-      },
-      "spl22": {
-        "name": "SPL22",
-        "market_cap": 193128.7744637705
-      },
-      "daos-fun-ecosystem": {
-        "name": "daos.fun Ecosystem",
-        "market_cap": 192200.9969836892
-      },
-      "erc20i": {
-        "name": "ERC20i",
-        "market_cap": 190358.8391197605
-      },
-      "decentralized-lottery": {
-        "name": "Decentralized Lottery",
-        "market_cap": 170116.1930508432
-      },
-      "dn-404": {
-        "name": " DN-404",
-        "market_cap": 154588.8373215719
-      },
-      "eigenpie-ecosystem": {
-        "name": "Eigenpie Ecosystem",
-        "market_cap": 137790.4829289022
-      },
-      "flaunch-ecosystem": {
-        "name": "Flaunch Ecosystem",
-        "market_cap": 134893.12360569334
-      },
-      "spore-fun-ecosystem": {
-        "name": "Spore.fun Ecosystem",
-        "market_cap": 108066.04563665425
-      },
-      "strata-ecosystem": {
-        "name": "Strata Ecosystem",
-        "market_cap": 102309.78346780613
-      },
-      "charms-ecosystem": {
-        "name": "Charms Ecosystem",
-        "market_cap": 99540.61265770269
-      },
-      "aarna-vault-tokens": {
-        "name": "aarna Vault Tokens",
-        "market_cap": 86679.04518248301
-      },
-      "farming-games": {
-        "name": "Farming Games",
-        "market_cap": 66823.31837284572
-      },
-      "kumbaya-launchpad": {
-        "name": "Kumbaya Launchpad",
-        "market_cap": 65454.875413829424
-      },
-      "dominion-market-ecosystem": {
-        "name": "Dominion Market Ecosystem",
-        "market_cap": 58284.93084070767
-      },
-      "pools-fun-ecosystem": {
-        "name": "Pools.fun Ecosystem",
-        "market_cap": 54770.486242531864
-      },
-      "recruitment-solutions": {
-        "name": "Recruitment",
-        "market_cap": 46202.51965509762
-      },
-      "time-fun-ecosystem": {
-        "name": "Time.fun Ecosystem",
-        "market_cap": 29943.008548844242
-      },
-      "farming-as-a-service-faas": {
-        "name": "Farming-as-a-Service (FaaS)",
-        "market_cap": 21672.591903270448
-      },
-      "printr-launchpad": {
-        "name": "Printr Launchpad",
-        "market_cap": 17010.260947081817
-      },
-      "etf": {
-        "name": "ETF",
-        "market_cap": 13560.749924311314
-      },
-      "nft-lending-borrowing": {
-        "name": "NFT Lending/Borrowing",
-        "market_cap": 5543.24322774147
-      },
-      "surge-launchpad": {
-        "name": "Surge Launchpad",
-        "market_cap": 5157.355451655903
-      },
-      "tokenized-closed-end-funds-cefs": {
-        "name": "Tokenized Closed-End Funds (CEFs)",
-        "market_cap": 774.9149380277103
-      }
-    }
-  },
-  {
     "date": "2026-10-09",
     "categories": {
       "smart-contract-platform": {
@@ -91992,6 +90459,1539 @@
       "tokenized-closed-end-funds-cefs": {
         "name": "Tokenized Closed-End Funds (CEFs)",
         "market_cap": 1427.7146044496344
+      },
+      "etf": {
+        "name": "ETF",
+        "market_cap": 515.2203260534001
+      }
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "categories": {
+      "smart-contract-platform": {
+        "name": "Smart Contract Platform",
+        "market_cap": 1391292802171.4324
+      },
+      "layer-1": {
+        "name": "Layer 1 (L1)",
+        "market_cap": 1370284524890.833
+      },
+      "proof-of-work-pow": {
+        "name": "Proof of Work (PoW)",
+        "market_cap": 980476329392.2688
+      },
+      "world-liberty-financial-portfolio": {
+        "name": "World Liberty Financial Portfolio",
+        "market_cap": 455887117722.89087
+      },
+      "proof-of-stake-pos": {
+        "name": "Proof of Stake (PoS)",
+        "market_cap": 330204126103.1478
+      },
+      "stablecoins": {
+        "name": "Stablecoins",
+        "market_cap": 277511194217.54047
+      },
+      "usd-stablecoin": {
+        "name": "USD Stablecoin",
+        "market_cap": 274854883930.89713
+      },
+      "fiat-backed-stablecoin": {
+        "name": "Fiat-backed Stablecoin",
+        "market_cap": 265712803858.43695
+      },
+      "made-in-usa": {
+        "name": "Made in USA",
+        "market_cap": 248428530112.68134
+      },
+      "exchange-based-tokens": {
+        "name": "Exchange-based Tokens",
+        "market_cap": 101795773835.4483
+      },
+      "base-native": {
+        "name": "Base Native",
+        "market_cap": 99225450384.41873
+      },
+      "alleged-sec-securities": {
+        "name": "Alleged SEC Securities",
+        "market_cap": 93292049823.06581
+      },
+      "made-in-china": {
+        "name": "Made in China",
+        "market_cap": 92085030537.05699
+      },
+      "centralized-exchange-token-cex": {
+        "name": "Centralized Exchange (CEX) Token",
+        "market_cap": 80395225084.59682
+      },
+      "genius-act-compliant-stablecoin": {
+        "name": "GENIUS Act Compliant Stablecoin",
+        "market_cap": 71973246034.65367
+      },
+      "mica-compliant-stablecoin": {
+        "name": "MiCA-Compliant Stablecoin",
+        "market_cap": 70197686554.47047
+      },
+      "real-world-assets-rwa": {
+        "name": "Real World Assets (RWA)",
+        "market_cap": 68743164360.10902
+      },
+      "tokenized-products": {
+        "name": "Tokenized Assets",
+        "market_cap": 51380861426.285255
+      },
+      "decentralized-finance-defi": {
+        "name": "Decentralized Finance (DeFi)",
+        "market_cap": 47346689289.444756
+      },
+      "coinlist-launchpad": {
+        "name": "CoinList Launchpad",
+        "market_cap": 43788088881.98522
+      },
+      "privacy": {
+        "name": "Privacy",
+        "market_cap": 34267749269.274353
+      },
+      "tokenized-private-credit": {
+        "name": "Tokenized Private Credit",
+        "market_cap": 29199246975.421307
+      },
+      "governance": {
+        "name": "Governance",
+        "market_cap": 28962741015.243816
+      },
+      "decentralized-exchange": {
+        "name": "Decentralized Exchange (DEX)",
+        "market_cap": 22361812656.024826
+      },
+      "quantum-resistant": {
+        "name": "Quantum-Resistant",
+        "market_cap": 20598794702.041973
+      },
+      "privacy-coins": {
+        "name": "Privacy Coins",
+        "market_cap": 19308110334.12194
+      },
+      "meme-token": {
+        "name": "Meme",
+        "market_cap": 17687360412.79942
+      },
+      "decentralized-perpetuals": {
+        "name": "Perpetuals",
+        "market_cap": 17659013741.936996
+      },
+      "infrastructure": {
+        "name": "Infrastructure",
+        "market_cap": 16524531020.682476
+      },
+      "zero-knowledge-zk": {
+        "name": "Zero Knowledge (ZK)",
+        "market_cap": 15574536142.307117
+      },
+      "decentralized-derivatives": {
+        "name": "Derivatives",
+        "market_cap": 15415254536.14801
+      },
+      "artificial-intelligence": {
+        "name": "Artificial Intelligence (AI)",
+        "market_cap": 15388684455.053787
+      },
+      "binance-alpha-spotlight": {
+        "name": "Binance Alpha Spotlight",
+        "market_cap": 14415256544.004232
+      },
+      "privacy-infrastructure": {
+        "name": "Privacy Infrastructure",
+        "market_cap": 11810447711.195251
+      },
+      "dog-themed-coins": {
+        "name": "Dog-Themed",
+        "market_cap": 10444917468.56038
+      },
+      "4chan-themed": {
+        "name": "4chan-Themed",
+        "market_cap": 9827279295.907236
+      },
+      "chain-abstraction": {
+        "name": "Chain Abstraction",
+        "market_cap": 9691411276.816975
+      },
+      "tokenized-treasuries": {
+        "name": "Tokenized Treasuries",
+        "market_cap": 7934212588.049131
+      },
+      "elon-musk-inspired-coins": {
+        "name": "Elon Musk-Inspired",
+        "market_cap": 7640329665.111812
+      },
+      "yzi-labs-portfolio": {
+        "name": "YZi Labs (Prev. Binance Labs) Portfolio",
+        "market_cap": 7521882560.814534
+      },
+      "rwa-protocol": {
+        "name": "RWA Protocol",
+        "market_cap": 7408405995.560863
+      },
+      "cross-chain-communication": {
+        "name": "Cross-chain Communication",
+        "market_cap": 6957926734.954026
+      },
+      "yield-farming": {
+        "name": "Yield Farming",
+        "market_cap": 6950753125.409767
+      },
+      "depin": {
+        "name": "DePIN",
+        "market_cap": 6373282090.77682
+      },
+      "layer-2": {
+        "name": "Layer 2 (L2)",
+        "market_cap": 6367112314.302311
+      },
+      "oracle": {
+        "name": "Oracle",
+        "market_cap": 6280740949.1525
+      },
+      "synthetic-dollar": {
+        "name": "Synthetic Dollar",
+        "market_cap": 6261250755.649147
+      },
+      "x402-ecosystem": {
+        "name": "x402 Ecosystem",
+        "market_cap": 6191533842.469364
+      },
+      "privacy-blockchain": {
+        "name": "Privacy Blockchain",
+        "market_cap": 5514785633.225426
+      },
+      "tokenized-commodities": {
+        "name": "Tokenized Commodities",
+        "market_cap": 5400222551.864086
+      },
+      "tokenized-gold": {
+        "name": "Tokenized Gold",
+        "market_cap": 5201364595.1975155
+      },
+      "binance-launchpool": {
+        "name": "Binance Launchpool",
+        "market_cap": 4834455895.042287
+      },
+      "automated-market-maker-amm": {
+        "name": "Automated Market Maker (AMM)",
+        "market_cap": 4743356287.247243
+      },
+      "data-availability": {
+        "name": "Data Availability",
+        "market_cap": 4441066759.875529
+      },
+      "stablecoin-issuer": {
+        "name": "Stablecoin Issuer",
+        "market_cap": 4382542372.764397
+      },
+      "defi-pulse-index-dpi": {
+        "name": "Index Coop Defi Index",
+        "market_cap": 4173449867.521892
+      },
+      "crypto-backed-stablecoin": {
+        "name": "Crypto-backed Stablecoin",
+        "market_cap": 4141278575.7319317
+      },
+      "bitcoin-fork": {
+        "name": "Bitcoin Fork",
+        "market_cap": 4125364921.351061
+      },
+      "lending-borrowing": {
+        "name": "Lending/Borrowing Protocols",
+        "market_cap": 3304459024.0254126
+      },
+      "yield-bearing-stablecoins": {
+        "name": "Yield-Bearing Stablecoin",
+        "market_cap": 3101276361.7356663
+      },
+      "directed-acyclic-graph-dag": {
+        "name": "Directed Acyclic Graph (DAG)",
+        "market_cap": 3093935101.609907
+      },
+      "non-fungible-tokens-nft": {
+        "name": "NFT",
+        "market_cap": 3039958723.823143
+      },
+      "ai-applications": {
+        "name": "AI Applications",
+        "market_cap": 3016805423.4223094
+      },
+      "launchpad": {
+        "name": "Launchpad",
+        "market_cap": 2977800563.5754805
+      },
+      "yield-bearing-tokens": {
+        "name": "Yield-Bearing Tokens",
+        "market_cap": 2803885692.539019
+      },
+      "tokenized-money-market-fund-mmfs": {
+        "name": "Tokenized Money Market Fund (MMFs)",
+        "market_cap": 2617381144.11608
+      },
+      "tokenized-stock": {
+        "name": "Tokenized Stocks",
+        "market_cap": 2599078098.581528
+      },
+      "trump-affiliated-tokens": {
+        "name": "Trump-Affiliated",
+        "market_cap": 2590584837.449686
+      },
+      "gaming": {
+        "name": "Gaming (GameFi)",
+        "market_cap": 2452801042.7615128
+      },
+      "layer-0-l0": {
+        "name": "Layer 0 (L0)",
+        "market_cap": 2442600619.228507
+      },
+      "ai-agents": {
+        "name": "AI Agents",
+        "market_cap": 2400141892.46059
+      },
+      "us-treasury-backed-stablecoin": {
+        "name": "US Treasury-backed Stablecoin",
+        "market_cap": 2379941715.643762
+      },
+      "crypto-card-issuer": {
+        "name": "Crypto Card Issuer",
+        "market_cap": 2308985648.9464817
+      },
+      "securitize-ecosystem": {
+        "name": "Securitize Ecosystem",
+        "market_cap": 2112610095.4675317
+      },
+      "wallets": {
+        "name": "Wallets",
+        "market_cap": 2053764648.11913
+      },
+      "frog-themed-coins": {
+        "name": "Frog-Themed",
+        "market_cap": 2014019659.2449386
+      },
+      "the-boy-s-club": {
+        "name": "The Boy’s Club",
+        "market_cap": 1958680639.8694627
+      },
+      "gambling": {
+        "name": "Gambling (GambleFi)",
+        "market_cap": 1696098494.5738833
+      },
+      "binance-wallet-ido": {
+        "name": "Binance Wallet IDO",
+        "market_cap": 1672128893.8973207
+      },
+      "solana-meme-coins": {
+        "name": "Solana Meme",
+        "market_cap": 1659987894.8561451
+      },
+      "binance-launchpad": {
+        "name": "Binance Launchpad",
+        "market_cap": 1606820406.3403301
+      },
+      "rollup": {
+        "name": "Rollup",
+        "market_cap": 1596130990.286592
+      },
+      "decentralized-options": {
+        "name": "Options",
+        "market_cap": 1572472016.225092
+      },
+      "tokenized-credit": {
+        "name": "Tokenized Credit",
+        "market_cap": 1476275131.5055573
+      },
+      "payment-solutions": {
+        "name": "Payment Solutions",
+        "market_cap": 1434057857.1154025
+      },
+      "metaverse": {
+        "name": "Metaverse",
+        "market_cap": 1410085945.1421745
+      },
+      "algorithmic-stablecoin": {
+        "name": "Algorithmic Stablecoin",
+        "market_cap": 1406939468.3527753
+      },
+      "neobank": {
+        "name": "Neobank",
+        "market_cap": 1339125957.515884
+      },
+      "binance-hodler-airdrops": {
+        "name": "Binance HODLer Airdrops",
+        "market_cap": 1311624017.0914018
+      },
+      "prediction-markets": {
+        "name": "Prediction Markets",
+        "market_cap": 1287529545.128719
+      },
+      "venice-ecosystem": {
+        "name": "Venice Ecosystem",
+        "market_cap": 1216529711.9607239
+      },
+      "identity": {
+        "name": "Decentralized Identifier (DID)",
+        "market_cap": 1189335627.3407936
+      },
+      "socialfi": {
+        "name": "SocialFi",
+        "market_cap": 1172760548.1831534
+      },
+      "timefi": {
+        "name": "TimeFi",
+        "market_cap": 1136222867.7823105
+      },
+      "storage": {
+        "name": "Storage",
+        "market_cap": 1129915014.5078194
+      },
+      "sidechain": {
+        "name": "SideChain",
+        "market_cap": 1119912987.2909403
+      },
+      "play-to-earn": {
+        "name": "Play To Earn",
+        "market_cap": 1070917569.0532011
+      },
+      "bstocks-ecosystem": {
+        "name": "bStocks Ecosystem",
+        "market_cap": 1055632660.1644981
+      },
+      "analytics": {
+        "name": "Analytics",
+        "market_cap": 1054057896.6853025
+      },
+      "masternodes": {
+        "name": "Masternodes",
+        "market_cap": 1012790129.1606846
+      },
+      "ondo-tokenized-assets": {
+        "name": "Ondo Tokenized Assets",
+        "market_cap": 999793736.3006972
+      },
+      "ai-framework": {
+        "name": "AI Framework",
+        "market_cap": 992084073.09371
+      },
+      "superchain-ecosystem": {
+        "name": "Optimism Superchain Ecosystem",
+        "market_cap": 981965179.8254516
+      },
+      "xstocks-ecosystem": {
+        "name": "BackedFi xStocks Ecosystem",
+        "market_cap": 974762899.8264105
+      },
+      "morpho-ecosystem": {
+        "name": "Morpho Ecosystem",
+        "market_cap": 914906837.9559073
+      },
+      "bitcoin-layer-2": {
+        "name": "Bitcoin Sidechains",
+        "market_cap": 898254782.6936948
+      },
+      "liquid-staking": {
+        "name": "Liquid Staking",
+        "market_cap": 887640901.7137399
+      },
+      "dex-aggregator": {
+        "name": "Dex Aggregator",
+        "market_cap": 841888809.4640467
+      },
+      "tokenized-exchange-traded-product-etps": {
+        "name": "Tokenized Exchange-Traded Product (ETPs)",
+        "market_cap": 833190782.7283653
+      },
+      "tokenized-exchange-traded-funds-etfs": {
+        "name": "Tokenized Exchange-Traded Funds (ETFs)",
+        "market_cap": 833175687.2670838
+      },
+      "eur-stablecoin": {
+        "name": "EUR Stablecoin",
+        "market_cap": 798482354.8327638
+      },
+      "superstate-ecosystem": {
+        "name": "Superstate Ecosystem",
+        "market_cap": 796397887.1163555
+      },
+      "tradable-ecosystem": {
+        "name": "Tradable Ecosystem",
+        "market_cap": 721543840.094195
+      },
+      "restaking": {
+        "name": "Restaking",
+        "market_cap": 711060818.6778586
+      },
+      "internet-of-things-iot": {
+        "name": "Internet of Things (IOT)",
+        "market_cap": 697663900.511324
+      },
+      "pump-fun": {
+        "name": "Pump.fun Ecosystem",
+        "market_cap": 685346979.1361214
+      },
+      "name-service": {
+        "name": "Name Service",
+        "market_cap": 684885049.226579
+      },
+      "gaming-blockchains": {
+        "name": "Gaming Blockchains",
+        "market_cap": 652178258.3072233
+      },
+      "bittensor-subnets": {
+        "name": "Bittensor Subnets",
+        "market_cap": 646697938.9668732
+      },
+      "ai-agent-launchpad": {
+        "name": "AI Agent Launchpad",
+        "market_cap": 612845458.9381257
+      },
+      "mobile-mining": {
+        "name": "Mobile Mining",
+        "market_cap": 610599904.0049427
+      },
+      "chinese-meme": {
+        "name": "Chinese Meme",
+        "market_cap": 583729230.071469
+      },
+      "vpn": {
+        "name": "VPN",
+        "market_cap": 569828483.1676302
+      },
+      "four-meme-ecosystem": {
+        "name": "Four.meme Ecosystem (BNB Memes)",
+        "market_cap": 564288072.2507579
+      },
+      "liquid-staking-governance-tokens": {
+        "name": "Liquid Staking Governance Tokens",
+        "market_cap": 554477228.5577924
+      },
+      "liquid-restaking-governance-token": {
+        "name": "Liquid Restaking Governance Tokens",
+        "market_cap": 545218458.8000383
+      },
+      "defai": {
+        "name": "DeFAI",
+        "market_cap": 540965256.6393281
+      },
+      "tokenized-non-us-government-securities": {
+        "name": "Tokenized Non-US Government Securities",
+        "market_cap": 489079187.80960244
+      },
+      "parallel-evm": {
+        "name": "Parallelized EVM",
+        "market_cap": 488562345.4888424
+      },
+      "robotics": {
+        "name": "Robotics",
+        "market_cap": 484474298.4925249
+      },
+      "btcfi": {
+        "name": "BTCfi Protocol",
+        "market_cap": 414813846.69162387
+      },
+      "gaming-utility-token": {
+        "name": "Gaming Utility Token",
+        "market_cap": 400714948.28293145
+      },
+      "modular-blockchain": {
+        "name": "Modular Blockchain",
+        "market_cap": 367577328.7595514
+      },
+      "ether-fi-ecosystem": {
+        "name": "Ether.fi Ecosystem",
+        "market_cap": 353354630.2936395
+      },
+      "ip-meme": {
+        "name": "IP Meme",
+        "market_cap": 352871103.35347027
+      },
+      "bridge-governance-tokens": {
+        "name": "Bridge Governance Tokens",
+        "market_cap": 344262093.35591483
+      },
+      "entertainment": {
+        "name": "Entertainment",
+        "market_cap": 340559505.23828703
+      },
+      "curve-ecosystem": {
+        "name": "Curve Ecosystem",
+        "market_cap": 328803985.2096739
+      },
+      "mev-protection": {
+        "name": "MEV Protection",
+        "market_cap": 328370670.63578236
+      },
+      "airdropped-tokens-by-nft-projects": {
+        "name": "Airdropped Tokens by NFT Projects",
+        "market_cap": 327521560.9603865
+      },
+      "cat-themed-coins": {
+        "name": "Cat-Themed",
+        "market_cap": 325221509.4063251
+      },
+      "murad-picks": {
+        "name": "Murad Picks",
+        "market_cap": 314341180.159501
+      },
+      "politifi": {
+        "name": "PolitiFi",
+        "market_cap": 307525938.28529996
+      },
+      "bridged-tokens": {
+        "name": "Bridged-Tokens",
+        "market_cap": 299092768.008887
+      },
+      "telegram_apps": {
+        "name": "Telegram Apps",
+        "market_cap": 290700601.14106995
+      },
+      "cefi": {
+        "name": "CeFi",
+        "market_cap": 289201882.7871626
+      },
+      "ai-meme-coins": {
+        "name": "AI Meme",
+        "market_cap": 266743325.11232203
+      },
+      "asset-backed-tokens": {
+        "name": "Crypto-Backed Tokens",
+        "market_cap": 266320137.16513762
+      },
+      "stock-market-themed": {
+        "name": "Stock market-themed",
+        "market_cap": 255573719.62243393
+      },
+      "seigniorage": {
+        "name": "Seigniorage",
+        "market_cap": 255088350.81276482
+      },
+      "avalanche-subnet": {
+        "name": "Avalanche L1",
+        "market_cap": 248956494.85950407
+      },
+      "sports": {
+        "name": "Sports",
+        "market_cap": 247031619.34524733
+      },
+      "midas-liquid-yield-tokens": {
+        "name": "Midas Liquid Yield Tokens",
+        "market_cap": 235742183.15278065
+      },
+      "gaming-governance-token": {
+        "name": "Gaming Governance Token",
+        "market_cap": 231829113.02343258
+      },
+      "jpy-stablecoin": {
+        "name": "JPY Stablecoin",
+        "market_cap": 225967367.18049076
+      },
+      "lsdfi": {
+        "name": "LSDFi",
+        "market_cap": 224870982.19351223
+      },
+      "buidlpad-launchpad": {
+        "name": "Buidlpad Launchpad",
+        "market_cap": 222535581.96833414
+      },
+      "bank-issued-stablecoin": {
+        "name": "Bank-Issued Stablecoin",
+        "market_cap": 221740889.4722473
+      },
+      "intent": {
+        "name": "Intent",
+        "market_cap": 214165177.63556966
+      },
+      "yield-aggregator": {
+        "name": "Yield Aggregator",
+        "market_cap": 209220405.67532384
+      },
+      "synthetic": {
+        "name": "Synthetic",
+        "market_cap": 208736109.58154756
+      },
+      "virtuals-protocol-ecosystem": {
+        "name": "Virtuals Protocol Ecosystem",
+        "market_cap": 202686350.05921158
+      },
+      "decentralized-science-desci": {
+        "name": "Decentralized Science (DeSci)",
+        "market_cap": 201688865.61797374
+      },
+      "rpg": {
+        "name": "RPG",
+        "market_cap": 200040317.8247419
+      },
+      "simulation-games": {
+        "name": "Simulation Games",
+        "market_cap": 197895836.16347843
+      },
+      "nest-ecosystem": {
+        "name": "Nest Ecosystem",
+        "market_cap": 180405399.02721155
+      },
+      "gaming-platform": {
+        "name": "Gaming Platform",
+        "market_cap": 177475735.98281965
+      },
+      "account-abstraction": {
+        "name": "Account Abstraction",
+        "market_cap": 177369585.31251523
+      },
+      "fixed-interest": {
+        "name": "Fixed Interest",
+        "market_cap": 176550661.57561263
+      },
+      "reality-ecosystem": {
+        "name": "Reality Ecosystem",
+        "market_cap": 175655967.43234986
+      },
+      "synths": {
+        "name": "Synthetic Asset",
+        "market_cap": 175621690.53749225
+      },
+      "synthetic-issuer": {
+        "name": "Synthetic Issuer",
+        "market_cap": 175154934.17988122
+      },
+      "tokenized-silver": {
+        "name": "Tokenized Silver",
+        "market_cap": 171346909.1677451
+      },
+      "lrtfi": {
+        "name": "LRTfi",
+        "market_cap": 167084928.6699148
+      },
+      "yield-tokenization": {
+        "name": "Yield Tokenization Protocol",
+        "market_cap": 165622809.3463611
+      },
+      "tokenfi-launchpad": {
+        "name": "TokenFi Launchpad",
+        "market_cap": 153099754.21629953
+      },
+      "cybersecurity": {
+        "name": "Cybersecurity",
+        "market_cap": 151383679.29608536
+      },
+      "remora-markets-tokenized-rstocks": {
+        "name": "Remora Markets Tokenized rStocks",
+        "market_cap": 150023321.41368935
+      },
+      "robinhood-chain-stocks-ecosystem": {
+        "name": "Robinhood Chain Stocks Ecosystem",
+        "market_cap": 142622485.69404516
+      },
+      "on-chain-gaming": {
+        "name": "On-chain Gaming",
+        "market_cap": 141195238.95289043
+      },
+      "echo-launchpad": {
+        "name": "Echo Launchpad",
+        "market_cap": 139524692.32849205
+      },
+      "robinhood-chain-meme": {
+        "name": "Robinhood Chain Meme",
+        "market_cap": 138250957.03095886
+      },
+      "rollups-as-a-service-raas": {
+        "name": "Rollups-as-a-Service (RaaS)",
+        "market_cap": 136671909.98098227
+      },
+      "trading-card-rwa-platform": {
+        "name": "Trading Card RWA Platform",
+        "market_cap": 135689845.95250967
+      },
+      "fan-token": {
+        "name": "Fan Token",
+        "market_cap": 134353501.41062397
+      },
+      "infofi": {
+        "name": "InfoFi",
+        "market_cap": 134224970.25271112
+      },
+      "chf-stablecoin": {
+        "name": "CHF Stablecoin",
+        "market_cap": 131167634.12472194
+      },
+      "base-meme-coins": {
+        "name": "Base Meme",
+        "market_cap": 128748508.67724869
+      },
+      "communication": {
+        "name": "Communication",
+        "market_cap": 118943488.72118238
+      },
+      "card-games": {
+        "name": "Card Games",
+        "market_cap": 115961190.177039
+      },
+      "wojak-themed": {
+        "name": "Wojak-Themed",
+        "market_cap": 109520785.05031967
+      },
+      "runes": {
+        "name": "Runes",
+        "market_cap": 107669927.71156114
+      },
+      "bitcoin-meme": {
+        "name": "Bitcoin Meme",
+        "market_cap": 106933833.45801252
+      },
+      "axie-infinity": {
+        "name": "Axie Infinity Ecosystem",
+        "market_cap": 104256323.1341043
+      },
+      "ondo-intelligent-portfolios": {
+        "name": "Ondo Intelligent Portfolios",
+        "market_cap": 101478769.9813724
+      },
+      "breeding": {
+        "name": "Breeding",
+        "market_cap": 99017356.39984521
+      },
+      "insurance": {
+        "name": "Insurance",
+        "market_cap": 98897399.91202411
+      },
+      "yield-optimizer": {
+        "name": "Yield Optimizer",
+        "market_cap": 98603605.89701962
+      },
+      "celebrity-themed-coins": {
+        "name": "Celebrity-Themed",
+        "market_cap": 96406788.80999488
+      },
+      "quest-to-earn": {
+        "name": "Quest-to-Earn",
+        "market_cap": 91937046.25427945
+      },
+      "real-estate": {
+        "name": "Tokenized Real Estate",
+        "market_cap": 91718949.67628165
+      },
+      "inscriptions": {
+        "name": "Inscriptions",
+        "market_cap": 91133002.6374426
+      },
+      "energy": {
+        "name": "Energy",
+        "market_cap": 90601741.63575098
+      },
+      "gaming-marketplace": {
+        "name": "Gaming Marketplace",
+        "market_cap": 89482821.6056951
+      },
+      "letsbonk-fun-ecosystem": {
+        "name": "BONK.fun Ecosystem",
+        "market_cap": 88248292.15653466
+      },
+      "impossible-launchpad": {
+        "name": "Impossible Finance Launchpad",
+        "market_cap": 87293757.90422535
+      },
+      "capital-launchpad": {
+        "name": "Capital Launchpad (Kaito)",
+        "market_cap": 87241236.6942347
+      },
+      "yearn-yfi-partnerships-mergers": {
+        "name": "Yearn Ecosystem",
+        "market_cap": 86815757.04478475
+      },
+      "metagovernance": {
+        "name": "Metagovernance",
+        "market_cap": 84576349.23478167
+      },
+      "pons-launchpad": {
+        "name": "Pons Launchpad",
+        "market_cap": 83001809.6505129
+      },
+      "binance-buildkey-tge": {
+        "name": "Binance Buildkey TGE",
+        "market_cap": 79538047.17331098
+      },
+      "unitas-ecosystem": {
+        "name": "Unitas Ecosystem",
+        "market_cap": 76684341.67872462
+      },
+      "appchains": {
+        "name": "Appchains",
+        "market_cap": 75953232.68262547
+      },
+      "nft-marketplace": {
+        "name": "NFT Marketplace",
+        "market_cap": 72919209.15162742
+      },
+      "terminal-of-truths": {
+        "name": "Terminal of Truths",
+        "market_cap": 69960244.76263307
+      },
+      "ton-meme-coins": {
+        "name": "TON Meme",
+        "market_cap": 69911985.87918375
+      },
+      "hybrid-token-standards": {
+        "name": "Hybrid Token Standards",
+        "market_cap": 69546119.52741314
+      },
+      "retail": {
+        "name": "Retail",
+        "market_cap": 66321034.21808499
+      },
+      "legal": {
+        "name": "Legal",
+        "market_cap": 65350136.583975345
+      },
+      "adventure-games": {
+        "name": "Adventure Games",
+        "market_cap": 63720657.290258296
+      },
+      "brc-20": {
+        "name": "BRC-20",
+        "market_cap": 61105848.58049844
+      },
+      "tokenized-pre-ipo-stocks": {
+        "name": "Tokenized Pre-IPO Stocks",
+        "market_cap": 60422845.89086402
+      },
+      "zoo-themed": {
+        "name": "Zoo-Themed",
+        "market_cap": 59956621.402719446
+      },
+      "tap-to-earn": {
+        "name": "Tap to Earn",
+        "market_cap": 57740194.20458648
+      },
+      "tokenized-commodity-exchange-traded-products-etps": {
+        "name": "Tokenized Commodity Exchange-Traded Products (ETPs)",
+        "market_cap": 56503049.954371914
+      },
+      "layer-3-l3": {
+        "name": "Layer 3 (L3)",
+        "market_cap": 56465090.91952742
+      },
+      "nftfi": {
+        "name": "NFTFi",
+        "market_cap": 55294058.61483169
+      },
+      "binance-megadrop": {
+        "name": "Binance Megadrop",
+        "market_cap": 54593731.994891346
+      },
+      "tiktok-meme": {
+        "name": "TikTok Meme",
+        "market_cap": 53190208.60515575
+      },
+      "decentralized-social-media-desoc": {
+        "name": "Decentralized Social Media (DeSOC)",
+        "market_cap": 52069906.12795749
+      },
+      "olympus-pro": {
+        "name": "Olympus Pro Ecosystem",
+        "market_cap": 47455638.88815175
+      },
+      "daomaker-ecosystem": {
+        "name": "DaoMaker Launchpad",
+        "market_cap": 47160193.44641231
+      },
+      "bridged-stablecoins": {
+        "name": "Bridged Stablecoin",
+        "market_cap": 45970949.52799344
+      },
+      "marketing": {
+        "name": "Marketing",
+        "market_cap": 45943571.21307503
+      },
+      "bridged-dai": {
+        "name": "Bridged DAI",
+        "market_cap": 45664263.040803894
+      },
+      "arcade-games": {
+        "name": "Arcade Games",
+        "market_cap": 44223011.25079447
+      },
+      "clanker-ecosystem": {
+        "name": "Clanker Ecosystem",
+        "market_cap": 43229046.16695156
+      },
+      "backpack-securities-ecosystem": {
+        "name": "Backpack Securities Ecosystem",
+        "market_cap": 42751727.63840484
+      },
+      "coinbase-ecosystem": {
+        "name": "Coinbase Ecosystem",
+        "market_cap": 40098505.914154105
+      },
+      "music": {
+        "name": "Music",
+        "market_cap": 39715407.43442573
+      },
+      "game-studio": {
+        "name": "Game Studio",
+        "market_cap": 38933377.37894864
+      },
+      "rebase-tokens": {
+        "name": "Rebase Tokens",
+        "market_cap": 38906998.517912365
+      },
+      "eco-friendly": {
+        "name": "Regenerative Finance (ReFi)",
+        "market_cap": 38879290.65135881
+      },
+      "parody-meme-coins": {
+        "name": "Parody Meme",
+        "market_cap": 38530992.25034605
+      },
+      "charity": {
+        "name": "Charity",
+        "market_cap": 38102624.84186076
+      },
+      "liquid-staking-tokens": {
+        "name": "Liquid Staking Tokens",
+        "market_cap": 37122931.734175205
+      },
+      "tourism": {
+        "name": "Tourism",
+        "market_cap": 36795763.44291057
+      },
+      "ohm-fork": {
+        "name": "Ohm Fork",
+        "market_cap": 36287474.02016165
+      },
+      "token-2022": {
+        "name": "Solana Token-2022",
+        "market_cap": 36145068.21199632
+      },
+      "farcaster-ecosystem": {
+        "name": "Farcaster Ecosystem",
+        "market_cap": 34723394.468820825
+      },
+      "massively-multiplayer-online-mmo": {
+        "name": "MMO",
+        "market_cap": 34588221.09254573
+      },
+      "education": {
+        "name": "Education",
+        "market_cap": 33211786.156097703
+      },
+      "republic-tokenized-pre-ipo-assets": {
+        "name": "Republic Tokenized Pre-IPO Assets",
+        "market_cap": 33029138.596535575
+      },
+      "e-commerce": {
+        "name": "E-commerce",
+        "market_cap": 31057679.807622593
+      },
+      "augmented-reality": {
+        "name": "Augmented Reality",
+        "market_cap": 28933766.294933826
+      },
+      "trading-bots": {
+        "name": "Trading Bots",
+        "market_cap": 28548936.268335287
+      },
+      "stonk-ecosystem": {
+        "name": "StonkFun Ecosystem",
+        "market_cap": 27593562.749303617
+      },
+      "healthcare": {
+        "name": "Healthcare",
+        "market_cap": 26899105.35121738
+      },
+      "action-games": {
+        "name": "Action Games",
+        "market_cap": 26368397.616911955
+      },
+      "gbp-stablecoin": {
+        "name": "GBP Stablecoin",
+        "market_cap": 26039631.175057977
+      },
+      "move-to-earn": {
+        "name": "Move To Earn",
+        "market_cap": 25032171.992928747
+      },
+      "memorial-themed": {
+        "name": "Memorial Themed",
+        "market_cap": 24222528.18268129
+      },
+      "baseline-ecosystem": {
+        "name": "Baseline Ecosystem",
+        "market_cap": 24217015.415993433
+      },
+      "metadao-launchpad": {
+        "name": "MetaDAO Launchpad",
+        "market_cap": 22763638.79659682
+      },
+      "aarna-vault-tokens": {
+        "name": "aarna Vault Tokens",
+        "market_cap": 22147464.834329326
+      },
+      "poolz-finance-launchpad": {
+        "name": "Poolz Finance Launchpad",
+        "market_cap": 22092901.86590852
+      },
+      "discord-bots": {
+        "name": "Discord Bots",
+        "market_cap": 21647075.659204673
+      },
+      "montra-launchpad": {
+        "name": "Montra Launchpad",
+        "market_cap": 21214704.43785861
+      },
+      "ip": {
+        "name": "IP",
+        "market_cap": 21154034.73513958
+      },
+      "strategy-games": {
+        "name": "Strategy Games",
+        "market_cap": 20187164.33853408
+      },
+      "sticker-themed-coin": {
+        "name": "Sticker-Themed Coins",
+        "market_cap": 19617706.87557571
+      },
+      "bankr-ecosystem": {
+        "name": "Bankr Ecosystem",
+        "market_cap": 19269021.899172038
+      },
+      "prediction-market-tools": {
+        "name": "Prediction Market Tools",
+        "market_cap": 18921858.289262246
+      },
+      "guild-scholarship": {
+        "name": "Guild and Scholarship",
+        "market_cap": 18916694.517732404
+      },
+      "defi-index": {
+        "name": "DeFi Index",
+        "market_cap": 18652463.641952842
+      },
+      "sports-games": {
+        "name": "Sports Games",
+        "market_cap": 18320817.753618166
+      },
+      "long-launchpad": {
+        "name": "Long Launchpad",
+        "market_cap": 17716074.862976495
+      },
+      "anime-themed-coins": {
+        "name": "Anime-Themed",
+        "market_cap": 16820983.83881453
+      },
+      "yield-tokenization-product": {
+        "name": "Yield Tokenization Product",
+        "market_cap": 16636746.731606841
+      },
+      "pump-fund-portfolio": {
+        "name": "Pump Fund Portfolio",
+        "market_cap": 16319905.23265048
+      },
+      "believe-app-ecosystem": {
+        "name": "Believe.app Ecosystem",
+        "market_cap": 15151011.964221835
+      },
+      "sgd-stablecoin": {
+        "name": "SGD Stablecoin",
+        "market_cap": 15000159.123872349
+      },
+      "dinari-ecosystem": {
+        "name": "Dinari Ecosystem",
+        "market_cap": 14240544.79602933
+      },
+      "chaingpt-pad": {
+        "name": "ChainGPT Launchpad",
+        "market_cap": 14158607.114079902
+      },
+      "aud-stablecoin": {
+        "name": "AUD Stablecoin",
+        "market_cap": 12243186.434269374
+      },
+      "cookie-launchpad": {
+        "name": "Cookie Launchpad",
+        "market_cap": 10565729.804154746
+      },
+      "prestocks-ecosystem": {
+        "name": "PreStocks Ecosystem",
+        "market_cap": 10064764.34347595
+      },
+      "ansem-io-ecosystem": {
+        "name": "Ansem.io Ecosystem",
+        "market_cap": 9919469.852641398
+      },
+      "virtual-reality": {
+        "name": "Virtual Reality",
+        "market_cap": 9670597.554133099
+      },
+      "mascot-themed": {
+        "name": "Mascot-Themed",
+        "market_cap": 9461367.00851605
+      },
+      "metals-io-ecosystem": {
+        "name": "Metals.io Ecosystem",
+        "market_cap": 8964657.49809589
+      },
+      "tokenized-uranium": {
+        "name": "Tokenized Uranium",
+        "market_cap": 8964657.49809589
+      },
+      "fractionalized-nft": {
+        "name": "Fractionalized NFT",
+        "market_cap": 8307674.586001326
+      },
+      "shooting-games": {
+        "name": "Shooting Games",
+        "market_cap": 8117777.006099943
+      },
+      "reserve-ecosystem": {
+        "name": "Reserve Ecosystem",
+        "market_cap": 7604570.176857456
+      },
+      "sui-meme": {
+        "name": "Sui Meme",
+        "market_cap": 7371282.5075248955
+      },
+      "jupiter-dtf": {
+        "name": "Jupiter DTF Launchpad",
+        "market_cap": 7056768.998392455
+      },
+      "wrapped-tokens": {
+        "name": "Wrapped-Tokens",
+        "market_cap": 7040075.228924579
+      },
+      "wall-street-bets-themed-coins": {
+        "name": "Wall Street Bets Themed",
+        "market_cap": 6271876.196298987
+      },
+      "hookr-fun-ecosystem": {
+        "name": "Hookr.fun Ecosystem",
+        "market_cap": 5359125.479070182
+      },
+      "cny-stablecoin": {
+        "name": "CNY Stablecoin",
+        "market_cap": 4806493.491832842
+      },
+      "nft-strategy-flywheel": {
+        "name": "NFT Strategy Flywheel",
+        "market_cap": 4762130.322305122
+      },
+      "uniswap-v4-hooks": {
+        "name": "Uniswap v4 Hooks",
+        "market_cap": 4736435.287541248
+      },
+      "nftstrategy-ecosystem": {
+        "name": "NFTStrategy Ecosystem",
+        "market_cap": 4725315.280117762
+      },
+      "rwafi": {
+        "name": "RWAfi",
+        "market_cap": 4677963.182834581
+      },
+      "paal-ai": {
+        "name": "PAAL AI Launchpad",
+        "market_cap": 4584764.923038939
+      },
+      "tokensets": {
+        "name": "TokenSets Ecosystem",
+        "market_cap": 4530686.295822757
+      },
+      "desci-meme": {
+        "name": "Desci Meme",
+        "market_cap": 4325804.094375617
+      },
+      "commodities-meme": {
+        "name": "Commodities Meme",
+        "market_cap": 3907989.6275401115
+      },
+      "racing-games": {
+        "name": "Racing Games",
+        "market_cap": 3670529.5659170966
+      },
+      "tron-meme": {
+        "name": "TRON Meme",
+        "market_cap": 3190284.4852296873
+      },
+      "nft-launchpad": {
+        "name": "NFT Launchpad",
+        "market_cap": 2906727.2069564657
+      },
+      "ascend-launchpad": {
+        "name": "Ascend Launchpad",
+        "market_cap": 2542520.7122016507
+      },
+      "argus-launchpad": {
+        "name": "Argus Launchpad",
+        "market_cap": 2431009.2460676054
+      },
+      "tessera-tokenized-pre-ipo-assets": {
+        "name": "Tessera Tokenized Pre-IPO Assets",
+        "market_cap": 2357379.075327812
+      },
+      "gotchiverse": {
+        "name": "Gotchiverse",
+        "market_cap": 2322410.0792765156
+      },
+      "country-themed-meme-coins": {
+        "name": "Country-Themed Meme",
+        "market_cap": 2004833.7719879705
+      },
+      "pools-launchpad": {
+        "name": "Pools Launchpad",
+        "market_cap": 1818771.3434564457
+      },
+      "commodity-backed-stablecoin": {
+        "name": "Commodity-backed Stablecoin",
+        "market_cap": 1491789.680796681
+      },
+      "drc-20": {
+        "name": "DRC-20",
+        "market_cap": 1470951.630237302
+      },
+      "src-20": {
+        "name": "SRC-20",
+        "market_cap": 1374603.9389878013
+      },
+      "camelot-launchpad": {
+        "name": "Camelot Launchpad",
+        "market_cap": 1361952.9968263388
+      },
+      "leveraged-token": {
+        "name": "Leveraged Token",
+        "market_cap": 1291439.3390893675
+      },
+      "zora-creator-coins": {
+        "name": "Zora Creator",
+        "market_cap": 1239284.849815519
+      },
+      "moonshot-ecosystem": {
+        "name": "Moonshot Ecosystem",
+        "market_cap": 1156793.6949586878
+      },
+      "etherfuse-ecosystem": {
+        "name": "Etherfuse Ecosystem",
+        "market_cap": 1119537.4742732113
+      },
+      "animal-racing": {
+        "name": "Animal Racing",
+        "market_cap": 1064459.8074452674
+      },
+      "anchored-ecosystem": {
+        "name": "Anchored Ecosystem",
+        "market_cap": 1013399.371897182
+      },
+      "idr-stablecoin": {
+        "name": "IDR Stablecoin",
+        "market_cap": 1003499.1674121742
+      },
+      "four-meme-tokenized-stocks-4stock": {
+        "name": "Four.Meme Tokenized Stocks (4Stock)",
+        "market_cap": 921173.9426486462
+      },
+      "fighting-games": {
+        "name": "Fighting Games",
+        "market_cap": 897683.0304543974
+      },
+      "krw-stablecoin": {
+        "name": "KRW Stablecoin",
+        "market_cap": 855121.2694347181
+      },
+      "sun-pump-ecosystem": {
+        "name": "Sun Pump Ecosystem",
+        "market_cap": 801050.9026499158
+      },
+      "mxn-stablecoin": {
+        "name": "MXN Stablecoin",
+        "market_cap": 794798.08397078
+      },
+      "market-making-solution": {
+        "name": "Market-Making Solution",
+        "market_cap": 758301.0200783842
+      },
+      "moltbook-and-openclaw-themed": {
+        "name": "Moltbook and Openclaw-Themed",
+        "market_cap": 725997.4869674237
+      },
+      "st0x-ecosystem": {
+        "name": "ST0x Ecosystem",
+        "market_cap": 645978.8942744175
+      },
+      "creatorbid-ecosystem": {
+        "name": "CreatorBid Ecosystem",
+        "market_cap": 644218.822990287
+      },
+      "bagsapp-ecosystem": {
+        "name": "BagsApp Ecosystem",
+        "market_cap": 600235.7124313092
+      },
+      "erc-404": {
+        "name": "ERC 404",
+        "market_cap": 597427.0042126445
+      },
+      "spl22": {
+        "name": "SPL22",
+        "market_cap": 580414.485839216
+      },
+      "pump-fun-creator": {
+        "name": "Pump.fun Creator",
+        "market_cap": 568477.8855110891
+      },
+      "christmas-themed": {
+        "name": "Christmas Themed",
+        "market_cap": 467794.4631134791
+      },
+      "realt-tokens": {
+        "name": "RealT Tokens",
+        "market_cap": 409312.81051948154
+      },
+      "orynth-ecosystem": {
+        "name": "Orynth Ecosystem",
+        "market_cap": 383505.05974197213
+      },
+      "zodiac-themed": {
+        "name": "Zodiac-Themed",
+        "market_cap": 340973.51497797546
+      },
+      "yoink-fun-launchpad": {
+        "name": "Yoink.fun Launchpad",
+        "market_cap": 295993.9064311007
+      },
+      "nft-lending-borrowing": {
+        "name": "NFT Lending/Borrowing",
+        "market_cap": 283501.1963812191
+      },
+      "nft-index": {
+        "name": "NFT Index",
+        "market_cap": 266554.52090611635
+      },
+      "topblastdotlol-ecosystem": {
+        "name": "topblast.lol Ecosystem",
+        "market_cap": 218048.752085882
+      },
+      "wormhole-assets": {
+        "name": "Wormhole Assets",
+        "market_cap": 217877.1778730495
+      },
+      "pump-science-ecosystem": {
+        "name": "Pump Science Ecosystem",
+        "market_cap": 199562.4141359351
+      },
+      "kommunitas": {
+        "name": "Kommunitas Launchpad",
+        "market_cap": 181394.2421818707
+      },
+      "duck-themed-coins": {
+        "name": "Duck-Themed",
+        "market_cap": 170324.2067988214
+      },
+      "openserv-ecosystem": {
+        "name": "OpenServ Ecosystem",
+        "market_cap": 169723.54166797307
+      },
+      "america-fun-launchpad": {
+        "name": "America.fun Launchpad",
+        "market_cap": 162388.64362670985
+      },
+      "privacy-focused-browser": {
+        "name": "Privacy Browser",
+        "market_cap": 155321.16643400225
+      },
+      "erc20i": {
+        "name": "ERC20i",
+        "market_cap": 137624.14288343364
+      },
+      "daos-fun-ecosystem": {
+        "name": "daos.fun Ecosystem",
+        "market_cap": 124974.79610088184
+      },
+      "reddit-points": {
+        "name": "Reddit Points",
+        "market_cap": 113631.09377846142
+      },
+      "strata-ecosystem": {
+        "name": "Strata Ecosystem",
+        "market_cap": 103168.44345508111
+      },
+      "stove-ecosystem": {
+        "name": "Stove Ecosystem",
+        "market_cap": 96670.1693468976
+      },
+      "charms-ecosystem": {
+        "name": "Charms Ecosystem",
+        "market_cap": 94048.30323597496
+      },
+      "emoji-themed": {
+        "name": "Emoji-Themed",
+        "market_cap": 83656.42954160721
+      },
+      "flaunch-ecosystem": {
+        "name": "Flaunch Ecosystem",
+        "market_cap": 80615.78357809303
+      },
+      "dn-404": {
+        "name": " DN-404",
+        "market_cap": 80220.84239099055
+      },
+      "eigenpie-ecosystem": {
+        "name": "Eigenpie Ecosystem",
+        "market_cap": 74676.52023652945
+      },
+      "spore-fun-ecosystem": {
+        "name": "Spore.fun Ecosystem",
+        "market_cap": 50560.48864204311
+      },
+      "farming-games": {
+        "name": "Farming Games",
+        "market_cap": 38393.99360591853
+      },
+      "hyperxpad-launchpad": {
+        "name": "HyperXpad Launchpad",
+        "market_cap": 36513.70504098316
+      },
+      "stx-city-ecosystem": {
+        "name": "STX.CITY Ecosystem",
+        "market_cap": 29660.59627165642
+      },
+      "pools-fun-ecosystem": {
+        "name": "Pools.fun Ecosystem",
+        "market_cap": 23360.163237885212
+      },
+      "kumbaya-launchpad": {
+        "name": "Kumbaya Launchpad",
+        "market_cap": 23094.834321431146
+      },
+      "recruitment-solutions": {
+        "name": "Recruitment",
+        "market_cap": 21548.870549593437
+      },
+      "time-fun-ecosystem": {
+        "name": "Time.fun Ecosystem",
+        "market_cap": 18808.067807882177
+      },
+      "farming-as-a-service-faas": {
+        "name": "Farming-as-a-Service (FaaS)",
+        "market_cap": 12343.256076779064
+      },
+      "lp-tokens": {
+        "name": "LP Tokens",
+        "market_cap": 12101.928178183349
+      },
+      "decentralized-lottery": {
+        "name": "Decentralized Lottery",
+        "market_cap": 11761.268700709612
+      },
+      "surge-launchpad": {
+        "name": "Surge Launchpad",
+        "market_cap": 9301.580748531978
+      },
+      "printr-launchpad": {
+        "name": "Printr Launchpad",
+        "market_cap": 7977.9162451937245
+      },
+      "tokenized-closed-end-funds-cefs": {
+        "name": "Tokenized Closed-End Funds (CEFs)",
+        "market_cap": 1423.2671571658454
       },
       "etf": {
         "name": "ETF",
