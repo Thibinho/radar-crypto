@@ -2418,5 +2418,25 @@
         "source": "CoinDesk"
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "events": [
+      {
+        "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
+        "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
+        "link": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
+        "source": "CoinDesk"
+      },
+      {
+        "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
+        "link": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ]
   }
 ]

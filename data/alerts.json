@@ -1,45 +1,51 @@
 {
-  "generated_at": "2026-12-08T17:47:42.296647+00:00",
+  "generated_at": "2026-12-09T20:07:08.316549+00:00",
   "movers": [
     {
-      "name": "Liquid Staking",
-      "change_pct": -18.3,
+      "name": "Restaking",
+      "change_pct": -21.8,
       "direction": "down",
-      "market_cap": 1479241062.01
+      "market_cap": 1257642442.93
+    },
+    {
+      "name": "Liquid Staking",
+      "change_pct": -20.6,
+      "direction": "down",
+      "market_cap": 1472268392.68
     },
     {
       "name": "Layer 1",
-      "change_pct": -17.8,
+      "change_pct": -15.3,
       "direction": "down",
-      "market_cap": 2761577327062.27
+      "market_cap": 2907197736575.17
     },
     {
-      "name": "Restaking",
-      "change_pct": -17.3,
+      "name": "SocialFi",
+      "change_pct": -15.3,
       "direction": "down",
-      "market_cap": 1256279277.48
+      "market_cap": 1196662725.13
     }
   ],
   "emerging": [
     {
       "name": "Tokenized Non-US Government Securities",
-      "change_pct": 45576.5,
-      "market_cap": 489079187.80960244
+      "change_pct": 46041.4,
+      "market_cap": 492780297.01941293
     },
     {
       "name": "Securitize Ecosystem",
-      "change_pct": 1152.6,
-      "market_cap": 2112610095.4675317
+      "change_pct": 1247.2,
+      "market_cap": 2265546392.175513
     },
     {
-      "name": "Nest Ecosystem",
-      "change_pct": 39.4,
-      "market_cap": 180405399.02721155
+      "name": "TimeFi",
+      "change_pct": 48.0,
+      "market_cap": 1181475056.6369863
     },
     {
       "name": "Quantum-Resistant",
-      "change_pct": 36.1,
-      "market_cap": 20598794702.041973
+      "change_pct": 28.5,
+      "market_cap": 20365859718.23432
     }
   ]
 }
