@@ -1,51 +1,39 @@
 {
-  "generated_at": "2026-12-09T20:07:08.316549+00:00",
+  "generated_at": "2026-12-10T22:04:42.491221+00:00",
   "movers": [
     {
       "name": "Restaking",
-      "change_pct": -21.8,
+      "change_pct": -21.5,
       "direction": "down",
-      "market_cap": 1257642442.93
+      "market_cap": 1231358387.9
     },
     {
       "name": "Liquid Staking",
-      "change_pct": -20.6,
+      "change_pct": -17.3,
       "direction": "down",
-      "market_cap": 1472268392.68
-    },
-    {
-      "name": "Layer 1",
-      "change_pct": -15.3,
-      "direction": "down",
-      "market_cap": 2907197736575.17
-    },
-    {
-      "name": "SocialFi",
-      "change_pct": -15.3,
-      "direction": "down",
-      "market_cap": 1196662725.13
+      "market_cap": 1458283028.94
     }
   ],
   "emerging": [
     {
       "name": "Tokenized Non-US Government Securities",
-      "change_pct": 46041.4,
-      "market_cap": 492780297.01941293
+      "change_pct": 45945.7,
+      "market_cap": 483632747.90125114
     },
     {
-      "name": "Securitize Ecosystem",
-      "change_pct": 1247.2,
-      "market_cap": 2265546392.175513
+      "name": "Cat-Themed",
+      "change_pct": 84.5,
+      "market_cap": 671056042.0768521
     },
     {
       "name": "TimeFi",
-      "change_pct": 48.0,
-      "market_cap": 1181475056.6369863
+      "change_pct": 53.9,
+      "market_cap": 1200859415.0612507
     },
     {
       "name": "Quantum-Resistant",
-      "change_pct": 28.5,
-      "market_cap": 20365859718.23432
+      "change_pct": 43.1,
+      "market_cap": 20470993275.435497
     }
   ]
 }
