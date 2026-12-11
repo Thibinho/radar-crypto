@@ -1,39 +1,38 @@
 {
-  "generated_at": "2026-12-10T22:04:42.491221+00:00",
+  "generated_at": "2026-12-11T22:58:27.000157+00:00",
   "movers": [
     {
       "name": "Restaking",
-      "change_pct": -21.5,
+      "change_pct": -17.1,
       "direction": "down",
-      "market_cap": 1231358387.9
-    },
-    {
-      "name": "Liquid Staking",
-      "change_pct": -17.3,
-      "direction": "down",
-      "market_cap": 1458283028.94
+      "market_cap": 1243380783.95
     }
   ],
   "emerging": [
     {
       "name": "Tokenized Non-US Government Securities",
-      "change_pct": 45945.7,
-      "market_cap": 483632747.90125114
-    },
-    {
-      "name": "Cat-Themed",
-      "change_pct": 84.5,
-      "market_cap": 671056042.0768521
+      "change_pct": 47270.9,
+      "market_cap": 488527908.10511416
     },
     {
       "name": "TimeFi",
-      "change_pct": 53.9,
-      "market_cap": 1200859415.0612507
+      "change_pct": 72.7,
+      "market_cap": 1272256367.8599486
     },
     {
-      "name": "Quantum-Resistant",
-      "change_pct": 43.1,
-      "market_cap": 20470993275.435497
+      "name": "Bridged DAI",
+      "change_pct": 36.4,
+      "market_cap": 58659405.911877915
+    },
+    {
+      "name": "Binance Buildkey TGE",
+      "change_pct": 35.9,
+      "market_cap": 109541024.76681209
+    },
+    {
+      "name": "Securitize Ecosystem",
+      "change_pct": 26.9,
+      "market_cap": 2373887967.330236
     }
   ]
 }
