@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-11T22:58:27.000157+00:00",
+  "generated_at": "2026-12-12T21:43:07.285939+00:00",
   "movers": [
     {
-      "name": "Restaking",
-      "change_pct": -17.1,
-      "direction": "down",
-      "market_cap": 1243380783.95
+      "name": "Bitcoin",
+      "change_pct": 18.7,
+      "direction": "up",
+      "market_cap": 5036477987.08
     }
   ],
   "emerging": [
     {
-      "name": "Tokenized Non-US Government Securities",
-      "change_pct": 47270.9,
-      "market_cap": 488527908.10511416
-    },
-    {
-      "name": "TimeFi",
-      "change_pct": 72.7,
-      "market_cap": 1272256367.8599486
-    },
-    {
       "name": "Bridged DAI",
-      "change_pct": 36.4,
-      "market_cap": 58659405.911877915
+      "change_pct": 91.3,
+      "market_cap": 74014280.24218823
+    },
+    {
+      "name": "Pons Launchpad",
+      "change_pct": 75.7,
+      "market_cap": 108962591.89424531
     },
     {
       "name": "Binance Buildkey TGE",
-      "change_pct": 35.9,
-      "market_cap": 109541024.76681209
+      "change_pct": 66.0,
+      "market_cap": 114119014.44321746
     },
     {
-      "name": "Securitize Ecosystem",
-      "change_pct": 26.9,
-      "market_cap": 2373887967.330236
+      "name": "TimeFi",
+      "change_pct": 53.8,
+      "market_cap": 1183426517.9992595
+    },
+    {
+      "name": "Prediction Markets",
+      "change_pct": 38.9,
+      "market_cap": 1469195078.2030582
     }
   ]
 }

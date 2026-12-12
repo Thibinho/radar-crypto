@@ -1,101 +1,101 @@
 {
-  "generated_at": "2026-12-11T22:58:28.185788+00:00",
+  "generated_at": "2026-12-12T21:43:09.242315+00:00",
   "items": [
+    {
+      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+      "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+      "source": "CoinDesk",
+      "published": "2026-12-12T18:55:27+00:00"
+    },
+    {
+      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+      "link": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+      "source": "CoinDesk",
+      "published": "2026-12-12T17:43:48+00:00"
+    },
+    {
+      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+      "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+      "source": "CoinDesk",
+      "published": "2026-12-12T17:16:39+00:00"
+    },
+    {
+      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+      "link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+      "source": "CoinDesk",
+      "published": "2026-12-12T16:55:48+00:00"
+    },
+    {
+      "title": "A 'Darwinian market' is coming, and Fed is the reason",
+      "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+      "source": "CoinDesk",
+      "published": "2026-12-12T15:00:00+00:00"
+    },
+    {
+      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+      "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+      "source": "CoinDesk",
+      "published": "2026-12-12T13:38:00+00:00"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-11T21:57:21+00:00"
+      "published": "2026-12-12T13:19:00+00:00"
+    },
+    {
+      "title": "Pourquoi Stellar (XLM) gagne plus de 20% sur une semaine alors que le marché crypto s’effondre ?",
+      "link": "https://cryptoast.fr/stellar-xlm-rebond-20-pourcent-quantique/",
+      "source": "Cryptoast",
+      "published": "2026-12-12T13:00:54+00:00"
+    },
+    {
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-12T12:02:00+00:00"
+    },
+    {
+      "title": "« Les cryptos deviendront la monnaie préférée des IA », selon le PDG de Coinbase",
+      "link": "https://cryptoast.fr/brian-armstrong-coinbase-cryptomonnaies-agents-ia/",
+      "source": "Cryptoast",
+      "published": "2026-12-12T12:00:35+00:00"
+    },
+    {
+      "title": "Arnaque au faux conseiller et applications crypto : pourquoi BNP Paribas ne remboursera pas 49 950 euros",
+      "link": "https://cryptoast.fr/bnp-paribas-arnaque-faux-conseiller-crypto-remboursement-49950-euros/",
+      "source": "Cryptoast",
+      "published": "2026-12-12T11:16:16+00:00"
+    },
+    {
+      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+      "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-12T09:13:00+00:00"
+    },
+    {
+      "title": "Opinion : La menace de l'IA et du quantique pourrait en réalité renforcer Bitcoin au lieu de l'affaiblir",
+      "link": "https://cryptoast.fr/menace-ia-quantique-pourrait-realite-renforcer-bitcoin-lieu-affaiblir/",
+      "source": "Cryptoast",
+      "published": "2026-12-12T08:00:55+00:00"
+    },
+    {
+      "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+      "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-12T06:44:00+00:00"
+    },
+    {
+      "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
+      "link": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+      "source": "CoinDesk",
+      "published": "2026-12-11T23:38:01+00:00"
     },
     {
       "title": "US lawmaker moves to block CFTC’s prediction market framework",
       "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published": "2026-12-11T21:52:25+00:00"
-    },
-    {
-      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-      "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-11T21:32:38+00:00"
-    },
-    {
-      "title": "Crypto-rapt à Nancy : de 10 à 14 ans de prison pour les trois ravisseurs",
-      "link": "https://cryptoast.fr/crypto-rapt-nancy-belle-mere-influenceur-condamnation/",
-      "source": "Cryptoast",
-      "published": "2026-12-11T20:12:40+00:00"
-    },
-    {
-      "title": "Ledger finds 7 more apps affected by private key vulnerability",
-      "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-11T19:59:39+00:00"
-    },
-    {
-      "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
-      "link": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
-      "source": "CoinDesk",
-      "published": "2026-12-11T19:29:53+00:00"
-    },
-    {
-      "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-      "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-11T17:43:44+00:00"
-    },
-    {
-      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-      "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-11T17:05:44+00:00"
-    },
-    {
-      "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
-      "link": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
-      "source": "CoinDesk",
-      "published": "2026-12-11T16:03:00+00:00"
-    },
-    {
-      "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
-      "link": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
-      "source": "CoinDesk",
-      "published": "2026-12-11T15:54:34+00:00"
-    },
-    {
-      "title": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
-      "link": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
-      "source": "CoinDesk",
-      "published": "2026-12-11T15:24:33+00:00"
-    },
-    {
-      "title": "Reports of bitcoin's death have always been greatly exaggerated",
-      "link": "https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated",
-      "source": "CoinDesk",
-      "published": "2026-12-11T14:45:41+00:00"
-    },
-    {
-      "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-      "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-11T13:15:00+00:00"
-    },
-    {
-      "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
-      "link": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-11T12:41:31+00:00"
-    },
-    {
-      "title": "Cryptos non déclarées : Bercy prépare-t-il un guichet de régularisation pour 2027 ?",
-      "link": "https://cryptoast.fr/cryptos-non-declarees-bercy-guichet-regularisation-2027/",
-      "source": "Cryptoast",
-      "published": "2026-12-11T12:36:58+00:00"
-    },
-    {
-      "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
-      "source": "CoinDesk",
-      "published": "2026-12-11T12:15:38+00:00"
     }
   ]
 }
