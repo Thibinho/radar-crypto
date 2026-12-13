@@ -2498,5 +2498,25 @@
         "source": "CoinDesk"
       }
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "events": [
+      {
+        "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+        "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+        "source": "CoinDesk"
+      },
+      {
+        "title": "« Si Ethereum s’effondre je perds 90% de ma fortune », déclare Vitalik Buterin",
+        "link": "https://cryptoast.fr/vitalik-buterin-ethereum-90-fortune-cyberattaque-ia/",
+        "source": "Cryptoast"
+      },
+      {
+        "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+        "link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+        "source": "CoinDesk"
+      }
+    ]
   }
 ]

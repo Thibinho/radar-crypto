@@ -1,38 +1,31 @@
 {
-  "generated_at": "2026-12-12T21:43:07.285939+00:00",
-  "movers": [
-    {
-      "name": "Bitcoin",
-      "change_pct": 18.7,
-      "direction": "up",
-      "market_cap": 5036477987.08
-    }
-  ],
+  "generated_at": "2026-12-13T21:00:02.378096+00:00",
+  "movers": [],
   "emerging": [
     {
-      "name": "Bridged DAI",
-      "change_pct": 91.3,
-      "market_cap": 74014280.24218823
-    },
-    {
-      "name": "Pons Launchpad",
-      "change_pct": 75.7,
-      "market_cap": 108962591.89424531
-    },
-    {
       "name": "Binance Buildkey TGE",
-      "change_pct": 66.0,
-      "market_cap": 114119014.44321746
+      "change_pct": 89.7,
+      "market_cap": 123482722.92836079
+    },
+    {
+      "name": "Bridged DAI",
+      "change_pct": 58.1,
+      "market_cap": 67202860.50673695
     },
     {
       "name": "TimeFi",
-      "change_pct": 53.8,
-      "market_cap": 1183426517.9992595
+      "change_pct": 53.4,
+      "market_cap": 1347387885.4257615
     },
     {
-      "name": "Prediction Markets",
-      "change_pct": 38.9,
-      "market_cap": 1469195078.2030582
+      "name": "Pons Launchpad",
+      "change_pct": 50.7,
+      "market_cap": 112385020.07424244
+    },
+    {
+      "name": "Fan Token",
+      "change_pct": 32.3,
+      "market_cap": 167457781.49393785
     }
   ]
 }
