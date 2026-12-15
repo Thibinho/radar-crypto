@@ -2518,5 +2518,25 @@
         "source": "CoinDesk"
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "events": [
+      {
+        "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+        "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
+        "link": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
+        "source": "CoinDesk"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ]
   }
 ]

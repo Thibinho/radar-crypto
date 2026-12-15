@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-13T21:00:02.378096+00:00",
+  "generated_at": "2026-12-15T00:49:17.242646+00:00",
   "movers": [],
   "emerging": [
     {
+      "name": "Layer 3 (L3)",
+      "change_pct": 123.8,
+      "market_cap": 126396886.14832862
+    },
+    {
+      "name": "Trading Bots",
+      "change_pct": 102.8,
+      "market_cap": 57892633.93166366
+    },
+    {
       "name": "Binance Buildkey TGE",
-      "change_pct": 89.7,
-      "market_cap": 123482722.92836079
+      "change_pct": 58.1,
+      "market_cap": 125784853.47266
     },
     {
       "name": "Bridged DAI",
-      "change_pct": 58.1,
-      "market_cap": 67202860.50673695
+      "change_pct": 39.3,
+      "market_cap": 63593471.276564404
     },
     {
-      "name": "TimeFi",
-      "change_pct": 53.4,
-      "market_cap": 1347387885.4257615
-    },
-    {
-      "name": "Pons Launchpad",
-      "change_pct": 50.7,
-      "market_cap": 112385020.07424244
-    },
-    {
-      "name": "Fan Token",
-      "change_pct": 32.3,
-      "market_cap": 167457781.49393785
+      "name": "Remora Markets Tokenized rStocks",
+      "change_pct": 27.4,
+      "market_cap": 191103903.53320214
     }
   ]
 }
