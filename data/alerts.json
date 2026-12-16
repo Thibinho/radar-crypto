@@ -1,21 +1,31 @@
 {
-  "generated_at": "2026-12-16T01:59:09.837860+00:00",
+  "generated_at": "2026-12-16T16:48:01.991954+00:00",
   "movers": [],
   "emerging": [
     {
       "name": "Layer 3 (L3)",
-      "change_pct": 125.0,
-      "market_cap": 127878054.5896542
+      "change_pct": 113.8,
+      "market_cap": 121509225.84925431
     },
     {
       "name": "Trading Bots",
-      "change_pct": 98.5,
-      "market_cap": 58156523.75396391
+      "change_pct": 94.9,
+      "market_cap": 57089091.902799174
+    },
+    {
+      "name": "Remora Markets Tokenized rStocks",
+      "change_pct": 34.2,
+      "market_cap": 211806240.46508572
     },
     {
       "name": "Binance Buildkey TGE",
-      "change_pct": 35.8,
-      "market_cap": 125113600.25459021
+      "change_pct": 32.7,
+      "market_cap": 122235168.64263311
+    },
+    {
+      "name": "Reality Ecosystem",
+      "change_pct": 29.3,
+      "market_cap": 237407486.67065895
     }
   ]
 }

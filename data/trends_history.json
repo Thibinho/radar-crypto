@@ -4983,14 +4983,14 @@
   {
     "date": "2026-12-16",
     "values": {
-      "crypto": 14.0,
-      "cryptomonnaie": 0.0,
-      "bitcoin": 63.0,
-      "btc": 19.0,
-      "alt": 13.0,
+      "crypto": 6.0,
+      "cryptomonnaie": 1.0,
+      "bitcoin": 37.0,
+      "btc": 17.0,
+      "alt": 4.0,
       "altcoin": 0.0,
-      "ethereum": 0.0,
-      "eth": 0.0
+      "ethereum": 2.2,
+      "eth": 1.9
     }
   }
 ]
