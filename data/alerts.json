@@ -1,31 +1,21 @@
 {
-  "generated_at": "2026-12-15T00:49:17.242646+00:00",
+  "generated_at": "2026-12-16T01:59:09.837860+00:00",
   "movers": [],
   "emerging": [
     {
       "name": "Layer 3 (L3)",
-      "change_pct": 123.8,
-      "market_cap": 126396886.14832862
+      "change_pct": 125.0,
+      "market_cap": 127878054.5896542
     },
     {
       "name": "Trading Bots",
-      "change_pct": 102.8,
-      "market_cap": 57892633.93166366
+      "change_pct": 98.5,
+      "market_cap": 58156523.75396391
     },
     {
       "name": "Binance Buildkey TGE",
-      "change_pct": 58.1,
-      "market_cap": 125784853.47266
-    },
-    {
-      "name": "Bridged DAI",
-      "change_pct": 39.3,
-      "market_cap": 63593471.276564404
-    },
-    {
-      "name": "Remora Markets Tokenized rStocks",
-      "change_pct": 27.4,
-      "market_cap": 191103903.53320214
+      "change_pct": 35.8,
+      "market_cap": 125113600.25459021
     }
   ]
 }
