@@ -2558,5 +2558,25 @@
         "source": "CoinDesk"
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "events": [
+      {
+        "title": "Bitcoin's scariest signal is here and it has a bullish history",
+        "link": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
+        "source": "CoinDesk"
+      },
+      {
+        "title": "Enfin un stablecoin euro digne de ce nom ? L’EURCV de Société Générale dépasse celui de Circle",
+        "link": "https://cryptoast.fr/societe-generale-stablecoin-euro-eurcv-depasse-circle-eurc/",
+        "source": "Cryptoast"
+      },
+      {
+        "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+        "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ]
   }
 ]
