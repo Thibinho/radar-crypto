@@ -1,31 +1,21 @@
 {
-  "generated_at": "2026-12-17T12:32:14.952785+00:00",
+  "generated_at": "2026-12-18T12:07:50.430412+00:00",
   "movers": [],
   "emerging": [
     {
-      "name": "Legal",
-      "change_pct": 121.3,
-      "market_cap": 65353480.22730906
+      "name": "Trading Bots",
+      "change_pct": 113.3,
+      "market_cap": 61194352.80307033
     },
     {
       "name": "Layer 3 (L3)",
-      "change_pct": 115.5,
-      "market_cap": 122260038.14728674
+      "change_pct": 104.0,
+      "market_cap": 118387012.45860496
     },
     {
-      "name": "Trading Bots",
-      "change_pct": 110.4,
-      "market_cap": 59928069.33136534
-    },
-    {
-      "name": "Remora Markets Tokenized rStocks",
-      "change_pct": 32.8,
-      "market_cap": 218153383.88729674
-    },
-    {
-      "name": "Reality Ecosystem",
-      "change_pct": 28.9,
-      "market_cap": 244601153.27230868
+      "name": "Binance Megadrop",
+      "change_pct": 34.8,
+      "market_cap": 73281712.90565118
     }
   ]
 }
