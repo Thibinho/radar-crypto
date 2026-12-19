@@ -2598,5 +2598,25 @@
         "source": "Cryptoast"
       }
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "events": [
+      {
+        "title": "Bittensor (TAO) est maintenant complètement résistant au quantique",
+        "link": "https://cryptoast.fr/bittensor-tao-resistance-quantique/",
+        "source": "Cryptoast"
+      },
+      {
+        "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+        "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+        "source": "CoinDesk"
+      },
+      {
+        "title": "Binance restricts KuCoin transactions following EU sanctions",
+        "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ]
   }
 ]

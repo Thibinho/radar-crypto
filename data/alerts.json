@@ -1,21 +1,31 @@
 {
-  "generated_at": "2026-12-18T12:07:50.430412+00:00",
+  "generated_at": "2026-12-19T11:36:53.056435+00:00",
   "movers": [],
   "emerging": [
     {
       "name": "Trading Bots",
-      "change_pct": 113.3,
-      "market_cap": 61194352.80307033
+      "change_pct": 136.7,
+      "market_cap": 67566591.64293005
     },
     {
       "name": "Layer 3 (L3)",
-      "change_pct": 104.0,
-      "market_cap": 118387012.45860496
+      "change_pct": 105.2,
+      "market_cap": 117487628.24993724
     },
     {
-      "name": "Binance Megadrop",
-      "change_pct": 34.8,
-      "market_cap": 73281712.90565118
+      "name": "Morpho Ecosystem",
+      "change_pct": 31.4,
+      "market_cap": 1226562357.6254675
+    },
+    {
+      "name": "Tradable Ecosystem",
+      "change_pct": 26.2,
+      "market_cap": 910718038.604195
+    },
+    {
+      "name": "Venice Ecosystem",
+      "change_pct": 26.1,
+      "market_cap": 1513940209.2823687
     }
   ]
 }
