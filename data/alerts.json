@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-19T11:36:53.056435+00:00",
+  "generated_at": "2026-12-20T11:44:35.415980+00:00",
   "movers": [],
   "emerging": [
     {
       "name": "Trading Bots",
-      "change_pct": 136.7,
-      "market_cap": 67566591.64293005
+      "change_pct": 112.6,
+      "market_cap": 65243817.925109565
     },
     {
       "name": "Layer 3 (L3)",
-      "change_pct": 105.2,
-      "market_cap": 117487628.24993724
+      "change_pct": 106.4,
+      "market_cap": 117800993.1874251
+    },
+    {
+      "name": "BONK.fun Ecosystem",
+      "change_pct": 48.3,
+      "market_cap": 127818219.84407023
+    },
+    {
+      "name": "Remora Markets Tokenized rStocks",
+      "change_pct": 34.6,
+      "market_cap": 217510710.29601035
     },
     {
       "name": "Morpho Ecosystem",
-      "change_pct": 31.4,
-      "market_cap": 1226562357.6254675
-    },
-    {
-      "name": "Tradable Ecosystem",
-      "change_pct": 26.2,
-      "market_cap": 910718038.604195
-    },
-    {
-      "name": "Venice Ecosystem",
-      "change_pct": 26.1,
-      "market_cap": 1513940209.2823687
+      "change_pct": 33.7,
+      "market_cap": 1269637332.1778443
     }
   ]
 }
