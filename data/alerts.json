@@ -1,31 +1,38 @@
 {
-  "generated_at": "2026-12-20T11:44:35.415980+00:00",
-  "movers": [],
+  "generated_at": "2026-12-21T14:29:12.932635+00:00",
+  "movers": [
+    {
+      "name": "RWA",
+      "change_pct": -37.7,
+      "direction": "down",
+      "market_cap": 47924875718.71
+    }
+  ],
   "emerging": [
     {
       "name": "Trading Bots",
-      "change_pct": 112.6,
-      "market_cap": 65243817.925109565
+      "change_pct": 110.9,
+      "market_cap": 64701795.800461344
     },
     {
       "name": "Layer 3 (L3)",
-      "change_pct": 106.4,
-      "market_cap": 117800993.1874251
-    },
-    {
-      "name": "BONK.fun Ecosystem",
-      "change_pct": 48.3,
-      "market_cap": 127818219.84407023
+      "change_pct": 94.0,
+      "market_cap": 110693803.26020592
     },
     {
       "name": "Remora Markets Tokenized rStocks",
-      "change_pct": 34.6,
-      "market_cap": 217510710.29601035
+      "change_pct": 48.8,
+      "market_cap": 240398634.77203125
     },
     {
-      "name": "Morpho Ecosystem",
-      "change_pct": 33.7,
-      "market_cap": 1269637332.1778443
+      "name": "BONK.fun Ecosystem",
+      "change_pct": 45.8,
+      "market_cap": 125624706.30256139
+    },
+    {
+      "name": "Reality Ecosystem",
+      "change_pct": 42.2,
+      "market_cap": 267184083.52649474
     }
   ]
 }
