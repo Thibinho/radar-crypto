@@ -2658,5 +2658,25 @@
         "source": "Cointelegraph"
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "events": [
+      {
+        "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+        "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+        "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+        "link": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+        "source": "CoinDesk"
+      }
+    ]
   }
 ]

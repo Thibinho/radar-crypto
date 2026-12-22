@@ -5057,5 +5057,18 @@
       "ethereum": 0.0,
       "eth": 3.0
     }
+  },
+  {
+    "date": "2026-12-22",
+    "values": {
+      "crypto": 7.0,
+      "cryptomonnaie": 0.0,
+      "bitcoin": 32.0,
+      "btc": 15.0,
+      "alt": 7.0,
+      "altcoin": 0.0,
+      "ethereum": 2.3,
+      "eth": 3.4
+    }
   }
 ]
