@@ -2678,5 +2678,25 @@
         "source": "CoinDesk"
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "events": [
+      {
+        "title": "Live updates: Bitcoin trading near $47,000 ahead of key inflation data",
+        "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+        "source": "CoinDesk"
+      },
+      {
+        "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+        "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Strategy en faillite ? « Il est probable que les créanciers demandent le remboursement en cash »",
+        "link": "https://cryptoast.fr/bitcoin-strategy-peut-faire-faillite/",
+        "source": "Cryptoast"
+      }
+    ]
   }
 ]

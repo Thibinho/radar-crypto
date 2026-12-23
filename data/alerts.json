@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-22T13:37:41.849311+00:00",
+  "generated_at": "2026-12-23T13:15:12.894357+00:00",
   "movers": [],
   "emerging": [
     {
       "name": "BONK.fun Ecosystem",
-      "change_pct": 40.8,
-      "market_cap": 116739363.96610592
+      "change_pct": 43.8,
+      "market_cap": 118106559.82161672
+    },
+    {
+      "name": "Optimism Superchain Ecosystem",
+      "change_pct": 29.6,
+      "market_cap": 1152106093.3757198
+    },
+    {
+      "name": "Ondo Intelligent Portfolios",
+      "change_pct": 29.3,
+      "market_cap": 137398549.62038547
     },
     {
       "name": "Venice Ecosystem",
-      "change_pct": 36.0,
-      "market_cap": 1532610395.0387092
-    },
-    {
-      "name": "Remora Markets Tokenized rStocks",
-      "change_pct": 34.2,
-      "market_cap": 256382559.1574881
-    },
-    {
-      "name": "Reality Ecosystem",
-      "change_pct": 31.3,
-      "market_cap": 286215477.8070435
+      "change_pct": 26.8,
+      "market_cap": 1609648529.1445832
     },
     {
       "name": "Tradable Ecosystem",
