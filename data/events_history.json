@@ -2698,5 +2698,25 @@
         "source": "Cryptoast"
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "events": [
+      {
+        "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+        "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+        "source": "CoinDesk"
+      },
+      {
+        "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+        "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Galeon arrête ses services crypto : l’AMF demande d’accélérer la restitution des fonds",
+        "link": "https://cryptoast.fr/galeon-arrete-services-crypto-atlantis/",
+        "source": "Cryptoast"
+      }
+    ]
   }
 ]
