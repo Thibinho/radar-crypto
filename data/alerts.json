@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-24T13:25:09.646231+00:00",
+  "generated_at": "2026-12-25T13:13:07.212072+00:00",
   "movers": [],
   "emerging": [
     {
       "name": "DaoMaker Launchpad",
-      "change_pct": 42.4,
-      "market_cap": 68595517.27338827
+      "change_pct": 56.9,
+      "market_cap": 76613415.78120303
     },
     {
-      "name": "BONK.fun Ecosystem",
-      "change_pct": 38.1,
-      "market_cap": 127707134.77891195
+      "name": "Zoo-Themed",
+      "change_pct": 37.6,
+      "market_cap": 58276145.04685845
     },
     {
       "name": "Ondo Intelligent Portfolios",
-      "change_pct": 30.4,
-      "market_cap": 141937846.8489913
-    },
-    {
-      "name": "Venice Ecosystem",
-      "change_pct": 27.8,
-      "market_cap": 1803749211.348824
+      "change_pct": 31.9,
+      "market_cap": 148605651.15913165
     },
     {
       "name": "Tradable Ecosystem",
       "change_pct": 26.2,
       "market_cap": 910718038.604195
+    },
+    {
+      "name": "BONK.fun Ecosystem",
+      "change_pct": 26.0,
+      "market_cap": 124891467.42053708
     }
   ]
 }
