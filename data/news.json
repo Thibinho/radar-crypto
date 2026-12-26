@@ -1,6 +1,90 @@
 {
-  "generated_at": "2026-12-25T13:13:09.180370+00:00",
+  "generated_at": "2026-12-26T12:35:16.518995+00:00",
   "items": [
+    {
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+      "source": "CoinDesk",
+      "published": "2026-12-26T12:30:00+00:00"
+    },
+    {
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-26T12:00:00+00:00"
+    },
+    {
+      "title": "Coinbase confirme un vol dans sa trésorerie après un bug, les fonds des clients sont épargnés",
+      "link": "https://journalducoin.com/actualites/coinbase-bug-depots-vol-tresorerie-fonds-clients/",
+      "source": "Journal du Coin",
+      "published": "2026-12-26T08:57:31+00:00"
+    },
+    {
+      "title": "Coinbase victime d'un vol à Noël : plus de 80 millions de dollars auraient disparu",
+      "link": "https://cryptoast.fr/coinbase-vol-bug-depots-80-millions-dollars/",
+      "source": "Cryptoast",
+      "published": "2026-12-26T08:30:27+00:00"
+    },
+    {
+      "title": "Donald Trump aurait touché plus de 256 millions de $ en cryptos : une enquête remonte la piste",
+      "link": "https://cryptoast.fr/wlfi-366-millions-dollars-portefeuilles-relies-trump-propublica/",
+      "source": "Cryptoast",
+      "published": "2026-12-26T07:00:30+00:00"
+    },
+    {
+      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+      "source": "CoinDesk",
+      "published": "2026-12-26T02:00:00+00:00"
+    },
+    {
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-25T21:50:46+00:00"
+    },
+    {
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-25T18:00:00+00:00"
+    },
+    {
+      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+      "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+      "source": "CoinDesk",
+      "published": "2026-12-25T17:00:00+00:00"
+    },
+    {
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-25T16:04:58+00:00"
+    },
+    {
+      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+      "link": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+      "source": "CoinDesk",
+      "published": "2026-12-25T15:00:00+00:00"
+    },
+    {
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "source": "CoinDesk",
+      "published": "2026-12-25T14:24:30+00:00"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-25T13:33:38+00:00"
+    },
+    {
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-25T13:31:41+00:00"
+    },
     {
       "title": "The SEC is breaking down the barriers between Wall Street and crypto",
       "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
@@ -12,90 +96,6 @@
       "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
       "source": "CoinDesk",
       "published": "2026-12-25T12:30:00+00:00"
-    },
-    {
-      "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
-      "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
-      "source": "CoinDesk",
-      "published": "2026-12-25T11:30:00+00:00"
-    },
-    {
-      "title": "Arnaque crypto : la Banque Populaire condamnée à verser 8 400 euros à une retraitée",
-      "link": "https://cryptoast.fr/arnaque-crypto-banque-populaire-condamnee/",
-      "source": "Cryptoast",
-      "published": "2026-12-25T11:27:40+00:00"
-    },
-    {
-      "title": "Interdiction du minage de Bitcoin en Chine : vers une pénurie mondiale de machines ?",
-      "link": "https://cryptoast.fr/chine-minage-bitcoin-risque-penurie-mondiale-machines/",
-      "source": "Cryptoast",
-      "published": "2026-12-25T10:04:56+00:00"
-    },
-    {
-      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-25T09:42:25+00:00"
-    },
-    {
-      "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
-      "link": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
-      "source": "CoinDesk",
-      "published": "2026-12-25T09:37:58+00:00"
-    },
-    {
-      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-25T08:44:07+00:00"
-    },
-    {
-      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-      "link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
-      "source": "CoinDesk",
-      "published": "2026-12-25T06:45:19+00:00"
-    },
-    {
-      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
-      "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-      "source": "CoinDesk",
-      "published": "2026-12-25T06:12:21+00:00"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-25T06:00:00+00:00"
-    },
-    {
-      "title": "6 of the biggest crypto security questions this year",
-      "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-25T01:49:00+00:00"
-    },
-    {
-      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-      "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-24T18:00:00+00:00"
-    },
-    {
-      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-24T17:31:54+00:00"
-    },
-    {
-      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-24T16:26:00+00:00"
-    },
-    {
-      "title": "Tradez 17 300 € de crypto sans frais avec Finst et recevez 20 € en BTC pour Noël",
-      "link": "https://cryptoast.fr/tradez-17-300-e-de-crypto-sans-frais-avec-finst-et-recevez-20-e-en-btc-pour-noel/",
-      "source": "Cryptoast",
-      "published": "2026-12-24T16:00:16+00:00"
     }
   ]
 }

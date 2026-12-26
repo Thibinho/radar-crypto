@@ -2738,5 +2738,25 @@
         "source": "CoinDesk"
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "events": [
+      {
+        "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+        "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+        "source": "CoinDesk"
+      },
+      {
+        "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+        "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Coinbase confirme un vol dans sa trésorerie après un bug, les fonds des clients sont épargnés",
+        "link": "https://journalducoin.com/actualites/coinbase-bug-depots-vol-tresorerie-fonds-clients/",
+        "source": "Journal du Coin"
+      }
+    ]
   }
 ]
