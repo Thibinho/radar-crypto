@@ -2758,5 +2758,25 @@
         "source": "Journal du Coin"
       }
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "events": [
+      {
+        "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+        "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Le nombre de cyberincidents bancaires explose : Bitcoin peut-il servir de plan B ?",
+        "link": "https://cryptoast.fr/90-cyberincidents-bancaires-2026-bitcoin-renforce/",
+        "source": "Cryptoast"
+      },
+      {
+        "title": "Satoshi Nakamoto : ce que révèlent les premiers PDF du livre blanc de Bitcoin",
+        "link": "https://cryptoast.fr/satoshi-nakamoto-pdf-livre-blanc-bitcoin/",
+        "source": "Cryptoast"
+      }
+    ]
   }
 ]

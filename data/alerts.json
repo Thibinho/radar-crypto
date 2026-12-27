@@ -1,16 +1,28 @@
 {
-  "generated_at": "2026-12-26T12:35:15.071900+00:00",
-  "movers": [],
+  "generated_at": "2026-12-27T12:47:17.440097+00:00",
+  "movers": [
+    {
+      "name": "RWA",
+      "change_pct": -39.2,
+      "direction": "down",
+      "market_cap": 48518444945.75
+    }
+  ],
   "emerging": [
     {
       "name": "DaoMaker Launchpad",
-      "change_pct": 68.2,
-      "market_cap": 82783407.85270403
+      "change_pct": 59.3,
+      "market_cap": 78769204.61966848
     },
     {
-      "name": "BONK.fun Ecosystem",
+      "name": "Quest-to-Earn",
+      "change_pct": 57.5,
+      "market_cap": 91345764.96979067
+    },
+    {
+      "name": "Zoo-Themed",
       "change_pct": 25.7,
-      "market_cap": 133581345.95929796
+      "market_cap": 54394404.15311963
     }
   ]
 }
