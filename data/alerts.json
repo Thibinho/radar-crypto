@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-27T12:47:17.440097+00:00",
+  "generated_at": "2026-12-28T15:46:32.114901+00:00",
   "movers": [
     {
       "name": "RWA",
-      "change_pct": -39.2,
-      "direction": "down",
-      "market_cap": 48518444945.75
+      "change_pct": 61.6,
+      "direction": "up",
+      "market_cap": 77462971054.11
     }
   ],
   "emerging": [
     {
+      "name": "Tokenized Assets",
+      "change_pct": 127.9,
+      "market_cap": 53328287156.13922
+    },
+    {
       "name": "DaoMaker Launchpad",
-      "change_pct": 59.3,
-      "market_cap": 78769204.61966848
+      "change_pct": 64.3,
+      "market_cap": 76580452.00274384
     },
     {
-      "name": "Quest-to-Earn",
-      "change_pct": 57.5,
-      "market_cap": 91345764.96979067
-    },
-    {
-      "name": "Zoo-Themed",
-      "change_pct": 25.7,
-      "market_cap": 54394404.15311963
+      "name": "Crypto-Backed Tokens",
+      "change_pct": 38.2,
+      "market_cap": 311861930.0625465
     }
   ]
 }
