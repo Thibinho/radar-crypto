@@ -1,28 +1,44 @@
 {
-  "generated_at": "2026-12-28T15:46:32.114901+00:00",
+  "generated_at": "2026-12-29T14:40:13.977966+00:00",
   "movers": [
     {
-      "name": "RWA",
-      "change_pct": 61.6,
+      "name": "SocialFi",
+      "change_pct": 20.6,
       "direction": "up",
-      "market_cap": 77462971054.11
+      "market_cap": 1513231628.31
+    },
+    {
+      "name": "Privacy",
+      "change_pct": 15.2,
+      "direction": "up",
+      "market_cap": 76984477831.35
     }
   ],
   "emerging": [
     {
-      "name": "Tokenized Assets",
-      "change_pct": 127.9,
-      "market_cap": 53328287156.13922
-    },
-    {
       "name": "DaoMaker Launchpad",
-      "change_pct": 64.3,
-      "market_cap": 76580452.00274384
+      "change_pct": 55.4,
+      "market_cap": 76212806.14786552
     },
     {
-      "name": "Crypto-Backed Tokens",
-      "change_pct": 38.2,
-      "market_cap": 311861930.0625465
+      "name": "Venice Ecosystem",
+      "change_pct": 32.5,
+      "market_cap": 2030274166.3258395
+    },
+    {
+      "name": "Zero Knowledge (ZK)",
+      "change_pct": 31.9,
+      "market_cap": 17366615927.548275
+    },
+    {
+      "name": "Zoo-Themed",
+      "change_pct": 27.5,
+      "market_cap": 51291832.05302376
+    },
+    {
+      "name": "Quantum-Resistant",
+      "change_pct": 25.8,
+      "market_cap": 22076068211.068157
     }
   ]
 }
