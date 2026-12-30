@@ -5161,5 +5161,18 @@
       "ethereum": 2.9,
       "eth": 3.6
     }
+  },
+  {
+    "date": "2026-12-30",
+    "values": {
+      "crypto": 12.0,
+      "cryptomonnaie": 0.0,
+      "bitcoin": 39.0,
+      "btc": 18.0,
+      "alt": 9.0,
+      "altcoin": 0.0,
+      "ethereum": 4.3,
+      "eth": 3.9
+    }
   }
 ]
