@@ -2838,5 +2838,25 @@
         "source": "Cointelegraph"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "events": [
+      {
+        "title": "La NSA alerte sur des algorithmes menacés par l’IA, dont certains utilisés par Bitcoin, Ethereum et Solana",
+        "link": "https://cryptoast.fr/nsa-ia-post-quantique-bitcoin-ethereum-solana-algorithmes-vulnerables/",
+        "source": "Cryptoast"
+      },
+      {
+        "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+        "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+        "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ]
   }
 ]

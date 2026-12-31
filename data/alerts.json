@@ -1,34 +1,44 @@
 {
-  "generated_at": "2026-12-30T13:47:19.494352+00:00",
+  "generated_at": "2026-12-31T13:59:41.121912+00:00",
   "movers": [
     {
       "name": "SocialFi",
-      "change_pct": 18.8,
+      "change_pct": 21.0,
       "direction": "up",
-      "market_cap": 1512106002.08
+      "market_cap": 1606091935.01
     },
     {
       "name": "Privacy",
-      "change_pct": 15.5,
+      "change_pct": 19.0,
       "direction": "up",
-      "market_cap": 81959260717.93
+      "market_cap": 87227457510.03
     }
   ],
   "emerging": [
     {
-      "name": "DaoMaker Launchpad",
-      "change_pct": 53.3,
-      "market_cap": 86425058.60724577
+      "name": "Quest-to-Earn",
+      "change_pct": 58.6,
+      "market_cap": 92265108.16011548
     },
     {
-      "name": "Automated Market Maker (AMM)",
-      "change_pct": 26.5,
-      "market_cap": 6474374161.655541
+      "name": "DaoMaker Launchpad",
+      "change_pct": 37.9,
+      "market_cap": 94578465.6436793
     },
     {
       "name": "Zero Knowledge (ZK)",
-      "change_pct": 25.9,
-      "market_cap": 19412471380.26536
+      "change_pct": 35.5,
+      "market_cap": 21378026064.926437
+    },
+    {
+      "name": "Quantum-Resistant",
+      "change_pct": 28.6,
+      "market_cap": 26371809242.141544
+    },
+    {
+      "name": "Automated Market Maker (AMM)",
+      "change_pct": 25.7,
+      "market_cap": 6860588750.506937
     }
   ]
 }
