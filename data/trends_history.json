@@ -5187,5 +5187,18 @@
       "ethereum": 4.1,
       "eth": 2.9
     }
+  },
+  {
+    "date": "2027-01-01",
+    "values": {
+      "crypto": 7.0,
+      "cryptomonnaie": 16.0,
+      "bitcoin": 36.0,
+      "btc": 13.0,
+      "alt": 11.0,
+      "altcoin": 0.0,
+      "ethereum": 4.7,
+      "eth": 3.0
+    }
   }
 ]

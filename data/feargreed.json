@@ -878,5 +878,10 @@
     "date": "2026-12-31",
     "value": 19,
     "classification": "Extreme Fear"
+  },
+  {
+    "date": "2027-01-01",
+    "value": 19,
+    "classification": "Extreme Fear"
   }
 ]
